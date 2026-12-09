@@ -5,9 +5,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   DEFAULT_IONIQ5_CONFIG,
+  DEFAULT_LUCID_CONFIG,
   estimateIoniq5Range,
+  estimateLucidRange,
   normalizeIoniq5Trim,
+  normalizeLucidTrim,
   rankIoniq5Listings,
+  rankLucidAirListings,
 } from '../src/utils/evRanker.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -179,4 +183,120 @@ test('rankIoniq5Listings includes % Off MSRP weighted slider and upgrades legacy
   assert.equal(res.top5[0].vin, 'VIN_2025_HIGH_MSRP');
   assert.ok(res.top5[0].breakdown.msrpSavings);
 });
+
+test('normalizeLucidTrim maps dealer and Lucid Direct trim strings cleanly', () => {
+  assert.equal(normalizeLucidTrim('Pure'), 'Pure');
+  assert.equal(normalizeLucidTrim('Touring'), 'Touring');
+  assert.equal(
+    normalizeLucidTrim('Grand Touring · DreamDrive Pro · 516 mi EPA · Available In 2 - 3 Weeks'),
+    'Grand Touring'
+  );
+  assert.equal(normalizeLucidTrim('Air Sapphire'), 'Sapphire');
+});
+
+test('estimateLucidRange prefers exact Lucid Direct EPA rating and falls back cleanly for dealers', () => {
+  const exact = estimateLucidRange({
+    year: 2023,
+    trim: 'Pure · DreamDrive · 384 mi EPA · Available In 2 - 3 Weeks',
+    drivetrain: 'AWD',
+  });
+  assert.equal(exact.miles, 384);
+  assert.equal(exact.estimated, false);
+
+  const fallbackTouring = estimateLucidRange({
+    year: 2025,
+    trim: 'Touring',
+    drivetrain: 'AWD',
+  });
+  assert.equal(fallbackTouring.miles, 406);
+  assert.equal(fallbackTouring.estimated, true);
+
+  const fallbackGT = estimateLucidRange({
+    year: 2022,
+    trim: 'Grand Touring',
+    drivetrain: 'AWD',
+  });
+  assert.equal(fallbackGT.miles, 516);
+  assert.equal(fallbackGT.estimated, true);
+});
+
+test('rankLucidAirListings honors $50k cap, keeps 2022 Grand Touring eligible, and enforces Grand Touring > Touring > Pure', () => {
+  const sample = [
+    { vin: 'L_PURE', year: 2024, make: 'Lucid', model: 'Air', trim: 'Pure · 410 mi EPA', drivetrain: 'RWD', price: 44000, miles: 12000, condition: 'used', source: 'autodev' },
+    { vin: 'L_TOURING', year: 2024, make: 'Lucid', model: 'Air', trim: 'Touring · 410 mi EPA', drivetrain: 'AWD', price: 44000, miles: 12000, condition: 'used', source: 'autodev' },
+    { vin: 'L_GT', year: 2024, make: 'Lucid', model: 'Air', trim: 'Grand Touring · 410 mi EPA', drivetrain: 'AWD', price: 44000, miles: 12000, condition: 'used', source: 'autodev' },
+    { vin: 'L_GT_2022', year: 2022, make: 'Lucid', model: 'Air', trim: 'Grand Touring · 516 mi EPA', drivetrain: 'AWD', price: 46000, miles: 15000, condition: 'used', source: 'lucid_direct' },
+    { vin: 'L_OVER50K', year: 2025, make: 'Lucid', model: 'Air', trim: 'Touring', drivetrain: 'AWD', price: 52500, miles: 4000, condition: 'used', source: 'autodev' },
+    { vin: 'IONIQ_IGNORED', year: 2025, make: 'Hyundai', model: 'Ioniq 5', trim: 'Limited', drivetrain: 'RWD', price: 36000, miles: 5000, condition: 'used', source: 'autodev' },
+  ];
+
+  const res = rankLucidAirListings(sample, DEFAULT_LUCID_CONFIG);
+  assert.equal(res.totalLucid, 5);
+  assert.equal(res.eligibleCount, 4);
+  assert.equal(res.disqualifiedCount, 1);
+  assert.equal(res.byVin.get('L_OVER50K').eligible, false);
+  assert.equal(res.byVin.get('L_GT_2022').eligible, true);
+  assert.equal(res.byVin.get('IONIQ_IGNORED'), undefined);
+
+  // Equal price/miles/year/range/condition => Grand Touring > Touring > Pure
+  const gtScore = res.byVin.get('L_GT').score;
+  const touringScore = res.byVin.get('L_TOURING').score;
+  const pureScore = res.byVin.get('L_PURE').score;
+  assert.ok(gtScore > touringScore);
+  assert.ok(touringScore > pureScore);
+});
+
+test('rankLucidAirListings hideLucidDirect toggle disqualifies stale lucid_direct imports cleanly', () => {
+  const sample = [
+    { vin: 'L_DIRECT', year: 2024, make: 'Lucid', model: 'Air', trim: 'Pure · 410 mi EPA', drivetrain: 'RWD', price: 35000, miles: 8000, condition: 'cpo', source: 'lucid_direct' },
+    { vin: 'L_DEALER', year: 2025, make: 'Lucid', model: 'Air', trim: 'Touring', drivetrain: 'AWD', price: 44000, miles: 12000, condition: 'used', source: 'autodev' },
+  ];
+
+  const res = rankLucidAirListings(sample, {
+    ...DEFAULT_LUCID_CONFIG,
+    hideLucidDirect: true,
+  });
+  assert.equal(res.eligibleCount, 1);
+  assert.equal(res.disqualifiedCount, 1);
+  assert.equal(res.top5[0].vin, 'L_DEALER');
+  assert.equal(res.byVin.get('L_DIRECT').eligible, false);
+  assert.ok(res.byVin.get('L_DIRECT').disqualifyReasons[0].includes('Lucid Direct'));
+});
+
+test('ranks real dashboard.json Lucid Air snapshot cleanly with and without Lucid Direct toggle', () => {
+  const snapPath = path.resolve(__dirname, '../public/data/dashboard.json');
+  const snapshot = JSON.parse(fs.readFileSync(snapPath, 'utf8'));
+  const activeListings = snapshot.listings.filter((l) => !l.removed_at);
+
+  const allRes = rankLucidAirListings(activeListings, DEFAULT_LUCID_CONFIG);
+  assert.ok(allRes.totalLucid >= 50);
+  assert.ok(allRes.eligibleCount >= 5);
+  assert.equal(allRes.eligibleCount + allRes.disqualifiedCount, allRes.totalLucid);
+  assert.equal(allRes.top5.length, 5);
+  assert.equal(allRes.top5[0].rank, 1);
+  for (let i = 0; i < allRes.top5.length; i++) {
+    if (i > 0) assert.ok(allRes.top5[i - 1].score >= allRes.top5[i].score);
+    assert.ok(allRes.top5[i].price <= 50000);
+    assert.ok(['Grand Touring', 'Touring', 'Pure'].includes(allRes.top5[i].normTrim));
+  }
+
+  // Archiving #1 removes it and promotes another listing into Top 5
+  const archivedVin = allRes.top5[0].vin;
+  const afterArchive = rankLucidAirListings(
+    activeListings.filter((l) => l.vin !== archivedVin),
+    DEFAULT_LUCID_CONFIG
+  );
+  assert.equal(afterArchive.top5.length, 5);
+  assert.ok(!afterArchive.top5.some((item) => item.vin === archivedVin));
+
+  // Hiding Lucid Direct leaves only Auto.dev dealer listings in Top 5
+  const dealersOnly = rankLucidAirListings(activeListings, {
+    ...DEFAULT_LUCID_CONFIG,
+    hideLucidDirect: true,
+  });
+  assert.ok(dealersOnly.eligibleCount >= 5);
+  assert.equal(dealersOnly.top5.length, 5);
+  assert.ok(dealersOnly.top5.every((item) => item.source !== 'lucid_direct'));
+});
+
 

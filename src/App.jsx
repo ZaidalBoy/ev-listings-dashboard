@@ -37,8 +37,11 @@ import {
 import {
   RANKER_STORAGE_KEY,
   cloneDefaultIoniq5Config,
+  cloneDefaultLucidConfig,
   rankIoniq5Listings,
+  rankLucidAirListings,
   sanitizeIoniq5Config,
+  sanitizeLucidConfig,
 } from './utils/evRanker.js';
 import { estimateListingMsrp } from './utils/msrpEstimator.js';
 
@@ -79,18 +82,24 @@ function writeLocalLucidImport(payload) {
   } catch {}
 }
 
-function readRankerConfig() {
+function readRankerConfigs() {
   try {
     const parsed = JSON.parse(localStorage.getItem(RANKER_STORAGE_KEY) || 'null');
-    return sanitizeIoniq5Config(parsed?.ioniq5);
+    return {
+      ioniq5: sanitizeIoniq5Config(parsed?.ioniq5),
+      lucidAir: sanitizeLucidConfig(parsed?.lucidAir),
+    };
   } catch {
-    return cloneDefaultIoniq5Config();
+    return {
+      ioniq5: cloneDefaultIoniq5Config(),
+      lucidAir: cloneDefaultLucidConfig(),
+    };
   }
 }
 
-function writeRankerConfig(ioniq5Config) {
+function writeRankerConfigs(configs) {
   try {
-    localStorage.setItem(RANKER_STORAGE_KEY, JSON.stringify({ ioniq5: ioniq5Config }));
+    localStorage.setItem(RANKER_STORAGE_KEY, JSON.stringify(configs));
   } catch {}
 }
 
@@ -99,7 +108,9 @@ export default function App() {
   const [isStaticMode, setIsStaticMode] = useState(IS_STATIC_BUILD);
   const [staticPrefs, setStaticPrefs] = useState(() => readLocalPrefs());
   const [lucidImport, setLucidImport] = useState(() => readLocalLucidImport());
-  const [ioniq5Config, setIoniq5Config] = useState(() => readRankerConfig());
+  const [rankerConfigs, setRankerConfigs] = useState(() => readRankerConfigs());
+  const ioniq5Config = rankerConfigs.ioniq5;
+  const lucidConfig = rankerConfigs.lucidAir;
   const [unfilteredServerListings, setUnfilteredServerListings] = useState(null);
   const [dashboard, setDashboard] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -354,17 +365,55 @@ export default function App() {
     [allUnfilteredListings, ioniq5Config]
   );
 
+  const lucidRanking = useMemo(
+    () => rankLucidAirListings(allUnfilteredListings, lucidConfig),
+    [allUnfilteredListings, lucidConfig]
+  );
+
+  const rankingByVin = useMemo(() => {
+    const merged = new Map(ioniq5Ranking.byVin);
+    for (const [vin, info] of lucidRanking.byVin.entries()) {
+      merged.set(vin, info);
+    }
+    return merged;
+  }, [ioniq5Ranking, lucidRanking]);
+
   const handleUpdateIoniq5Config = useCallback((nextConfig) => {
     const sanitized = sanitizeIoniq5Config(nextConfig);
-    setIoniq5Config(sanitized);
-    writeRankerConfig(sanitized);
+    setRankerConfigs((prev) => {
+      const updated = { ...prev, ioniq5: sanitized };
+      writeRankerConfigs(updated);
+      return updated;
+    });
   }, []);
 
   const handleResetIoniq5Config = useCallback(() => {
     const defaults = cloneDefaultIoniq5Config();
-    setIoniq5Config(defaults);
-    writeRankerConfig(defaults);
+    setRankerConfigs((prev) => {
+      const updated = { ...prev, ioniq5: defaults };
+      writeRankerConfigs(updated);
+      return updated;
+    });
     showToast('Ioniq 5 ranking weights and dealbreakers reset to defaults.');
+  }, [showToast]);
+
+  const handleUpdateLucidConfig = useCallback((nextConfig) => {
+    const sanitized = sanitizeLucidConfig(nextConfig);
+    setRankerConfigs((prev) => {
+      const updated = { ...prev, lucidAir: sanitized };
+      writeRankerConfigs(updated);
+      return updated;
+    });
+  }, []);
+
+  const handleResetLucidConfig = useCallback(() => {
+    const defaults = cloneDefaultLucidConfig();
+    setRankerConfigs((prev) => {
+      const updated = { ...prev, lucidAir: defaults };
+      writeRankerConfigs(updated);
+      return updated;
+    });
+    showToast('Lucid Air ranking weights and dealbreakers reset to defaults.');
   }, [showToast]);
 
   const selectedListing = useMemo(() => {
@@ -546,14 +595,14 @@ export default function App() {
     const raw = dashboard?.listings || [];
     if (sort !== 'score_desc') return raw;
     return [...raw].sort((a, b) => {
-      const ra = ioniq5Ranking.byVin.get(a.vin);
-      const rb = ioniq5Ranking.byVin.get(b.vin);
+      const ra = rankingByVin.get(a.vin);
+      const rb = rankingByVin.get(b.vin);
       const sa = ra?.eligible ? ra.score : ra ? -1 : -2;
       const sb = rb?.eligible ? rb.score : rb ? -1 : -2;
       if (sb !== sa) return sb - sa;
       return (a.price ?? 9e9) - (b.price ?? 9e9);
     });
-  }, [dashboard, sort, ioniq5Ranking]);
+  }, [dashboard, sort, rankingByVin]);
 
   if (loading || !dashboard) {
     return (
@@ -786,7 +835,7 @@ export default function App() {
               onClick={() => setActiveTab('top_picks')}
             >
               <Award size={14} /> Top 5 Picks
-              {ioniq5Ranking.top5.length > 0 && (
+              {(ioniq5Ranking.top5.length > 0 || lucidRanking.top5.length > 0) && (
                 <span
                   className="mono"
                   style={{
@@ -797,7 +846,7 @@ export default function App() {
                     color: 'var(--accent-ev-dark)',
                   }}
                 >
-                  Ioniq 5
+                  Ioniq 5 · Lucid
                 </span>
               )}
             </button>
@@ -844,8 +893,13 @@ export default function App() {
             ioniq5Config={ioniq5Config}
             onUpdateIoniq5Config={handleUpdateIoniq5Config}
             onResetIoniq5Config={handleResetIoniq5Config}
+            lucidRanking={lucidRanking}
+            lucidConfig={lucidConfig}
+            onUpdateLucidConfig={handleUpdateLucidConfig}
+            onResetLucidConfig={handleResetLucidConfig}
             onSelectVin={setSelectedVin}
             onToggleStar={handleToggleStar}
+            onToggleSold={handleToggleSold}
           />
         ) : activeTab === 'audit' ? (
           <QuotaAuditView
@@ -952,7 +1006,7 @@ export default function App() {
                   onChange={(e) => setSort(e.target.value)}
                 >
                   <option value="updated_desc">Sort: Recently Updated</option>
-                  <option value="score_desc">Sort: Best Match Score (Ioniq 5)</option>
+                  <option value="score_desc">Sort: Best Match Score (Ranked EVs)</option>
                   <option value="msrp_pct_desc">Sort: Biggest % Off MSRP</option>
                   <option value="msrp_saved_desc">Sort: Most $ Saved vs MSRP</option>
                   <option value="price_asc">Sort: Price Low → High</option>
@@ -1019,7 +1073,7 @@ export default function App() {
                   const drop = getPriceDropAmount(item);
                   const fresh = isNewToday(item);
                   const isSold = Boolean(item.removed_at);
-                  const rankInfo = ioniq5Ranking.byVin.get(item.vin);
+                  const rankInfo = rankingByVin.get(item.vin);
                   const msrpInfo = estimateListingMsrp(item);
                   return (
                     <article
@@ -1099,7 +1153,9 @@ export default function App() {
                             </h3>
                             <p className="card-trim">
                               {item.trim || item.body_style || 'Electric'}
-                              {rankInfo?.epaRange ? ` · ${rankInfo.epaRange} mi EPA` : ''}
+                              {rankInfo?.epaRange && !String(item.trim || '').includes('mi EPA')
+                                ? ` · ${rankInfo.epaRange} mi EPA`
+                                : ''}
                             </p>
                           </div>
                           <div className="card-price-block">
@@ -1177,7 +1233,7 @@ export default function App() {
                     {displayedListings.map((item) => {
                       const drop = getPriceDropAmount(item);
                       const isSold = Boolean(item.removed_at);
-                      const rankInfo = ioniq5Ranking.byVin.get(item.vin);
+                      const rankInfo = rankingByVin.get(item.vin);
                       const msrpInfo = estimateListingMsrp(item);
                       return (
                         <tr
@@ -1308,7 +1364,7 @@ export default function App() {
 
       <ListingDrawer
         listing={selectedListing}
-        rankingInfo={selectedListing ? ioniq5Ranking.byVin.get(selectedListing.vin) || null : null}
+        rankingInfo={selectedListing ? rankingByVin.get(selectedListing.vin) || null : null}
         liveApiConfigured={cacheStatus.liveApiConfigured}
         onClose={() => setSelectedVin(null)}
         onToggleStar={(listing) => handleToggleStar(listing)}

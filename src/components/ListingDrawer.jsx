@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { X, Star, ExternalLink, RefreshCw, MapPin, Gauge, Palette, Building2, Check, Award, EyeOff, RotateCcw, Calculator } from 'lucide-react';
 import { formatCurrency, formatMiles, formatRelativeTime, getPriceDropAmount } from '../utils/formatters.js';
-import { IONIQ5_DIMENSIONS } from '../utils/evRanker.js';
+import { IONIQ5_DIMENSIONS, LUCID_DIMENSIONS } from '../utils/evRanker.js';
 import { estimateListingMsrp } from '../utils/msrpEstimator.js';
 
 export default function ListingDrawer({
@@ -316,7 +316,11 @@ export default function ListingDrawer({
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12px', fontWeight: 700 }}>
                 <Award size={14} style={{ color: rankingInfo.eligible ? 'var(--accent-ev-dark)' : 'var(--status-danger)' }} />
-                <span>Ioniq 5 Ranker Assessment</span>
+                <span>
+                  {rankingInfo.profileId === 'lucid_air'
+                    ? 'Lucid Air Ranker Assessment'
+                    : 'Ioniq 5 Ranker Assessment'}
+                </span>
               </div>
               {rankingInfo.eligible ? (
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
@@ -335,10 +339,12 @@ export default function ListingDrawer({
             {rankingInfo.eligible ? (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                 <div style={{ fontSize: '11px', color: 'var(--ink-secondary)', marginBottom: '2px' }}>
-                  Est. EPA Range: <strong className="mono">{rankingInfo.epaRange} mi</strong> ({rankingInfo.normTrim} · {rankingInfo.normDrivetrain})
+                  {rankingInfo.epaEstimated === false ? 'EPA Range' : 'Est. EPA Range'}:{' '}
+                  <strong className="mono">{rankingInfo.epaRange} mi</strong> ({rankingInfo.normTrim} · {rankingInfo.normDrivetrain})
                 </div>
-                {IONIQ5_DIMENSIONS.map((dim) => {
-                  const b = rankingInfo.breakdown[dim.key];
+                {(rankingInfo.profileId === 'lucid_air' ? LUCID_DIMENSIONS : IONIQ5_DIMENSIONS).map((dim) => {
+                  const b = rankingInfo.breakdown?.[dim.key];
+                  if (!b) return null;
                   return (
                     <div key={dim.key} className="score-mini-row">
                       <span className="score-mini-label" style={{ width: '92px' }}>

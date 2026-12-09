@@ -77,6 +77,80 @@ export const DEFAULT_IONIQ5_CONFIG = {
   },
 };
 
+export const LUCID_DIMENSIONS = [
+  {
+    key: 'price',
+    rank: 1,
+    label: 'Price',
+    description: 'Lower listing price scores higher',
+    color: '#059669',
+  },
+  {
+    key: 'mileage',
+    rank: 2,
+    label: 'Mileage',
+    description: 'Lower odometer miles score higher',
+    color: '#0d9488',
+  },
+  {
+    key: 'year',
+    rank: 3,
+    label: 'Model Year',
+    description: 'Newer model year weighted higher (2025 > 2024 > 2023 > 2022)',
+    color: '#d97706',
+  },
+  {
+    key: 'trim',
+    rank: 4,
+    label: 'Trim',
+    description: 'Grand Touring > Touring > Pure',
+    color: '#7c3aed',
+  },
+  {
+    key: 'range',
+    rank: 5,
+    label: 'EPA Range',
+    description: 'Higher EPA range (exact Lucid or trim est.)',
+    color: '#0284c7',
+  },
+  {
+    key: 'msrpSavings',
+    rank: 6,
+    label: '% Off MSRP',
+    description: 'Bigger % discount vs original MSRP scores higher',
+    color: '#10b981',
+  },
+  {
+    key: 'condition',
+    rank: 7,
+    label: 'Condition',
+    description: 'Certified Pre-Owned (CPO) over Used',
+    color: '#475569',
+  },
+];
+
+export const ALL_LUCID_TRIMS = [
+  'Grand Touring',
+  'Touring',
+  'Pure',
+  'Sapphire',
+];
+
+export const DEFAULT_LUCID_CONFIG = {
+  maxPrice: 50000,
+  allowedTrims: ['Grand Touring', 'Touring', 'Pure'],
+  hideLucidDirect: false,
+  weights: {
+    price: 32,
+    mileage: 20,
+    year: 14,
+    trim: 12,
+    range: 10,
+    msrpSavings: 6,
+    condition: 6,
+  },
+};
+
 export const RANKER_PROFILES = [
   {
     id: 'ioniq5',
@@ -91,8 +165,8 @@ export const RANKER_PROFILES = [
     make: 'Lucid',
     model: 'Air',
     label: 'Lucid Air',
-    ready: false,
-    subtitle: 'Separate Lucid Air ranking profile (dimensions & weights coming next)',
+    ready: true,
+    subtitle: 'Grand Touring, Touring & Pure · <= $50k · Price > Mileage > Year > Trim > Range > % Off MSRP > Condition',
   },
 ];
 
@@ -156,6 +230,55 @@ export function estimateIoniq5Range(listing) {
   return { miles: dt === 'AWD' ? 266 : 303, estimated: true };
 }
 
+export function normalizeLucidTrim(rawTrim) {
+  const s = String(rawTrim || '').trim();
+  if (!s) return 'Unknown';
+  if (/grand\s+touring/i.test(s)) return 'Grand Touring';
+  if (/sapphire/i.test(s)) return 'Sapphire';
+  if (/touring/i.test(s)) return 'Touring';
+  if (/pure/i.test(s)) return 'Pure';
+  return s;
+}
+
+/**
+ * Resolve EPA-estimated range (miles) for a Lucid Air listing.
+ * Uses exact parsed EPA range from Lucid Direct imports first (accounts for 19"/20" wheels),
+ * then falls back to official Year + Trim EPA ratings for Auto.dev dealer listings.
+ */
+export function estimateLucidRange(listing) {
+  const metaRange = String(listing?.lucidMeta?.range || '');
+  const trimText = String(listing?.trim || '');
+  const combined = `${metaRange} ${trimText}`;
+  const exactMatch =
+    combined.match(/\b(\d{3})\s*mi\s*EPA\b/i) ||
+    metaRange.match(/\b(\d{3})\s*mi\b/i);
+  if (exactMatch) {
+    const miles = Number(exactMatch[1]);
+    if (miles >= 250 && miles <= 600) {
+      return { miles, estimated: false };
+    }
+  }
+
+  const year = Number(listing?.year) || 2025;
+  const trim = normalizeLucidTrim(listing?.trim);
+
+  if (trim === 'Sapphire') return { miles: 427, estimated: true };
+  if (trim === 'Grand Touring') {
+    return { miles: year >= 2025 ? 512 : 516, estimated: true };
+  }
+  if (trim === 'Touring') {
+    if (year >= 2025) return { miles: 406, estimated: true };
+    if (year === 2024) return { miles: 411, estimated: true };
+    return { miles: 425, estimated: true };
+  }
+  if (trim === 'Pure') {
+    if (year >= 2025) return { miles: 420, estimated: true };
+    if (year === 2024) return { miles: 419, estimated: true };
+    return { miles: 410, estimated: true };
+  }
+  return { miles: 410, estimated: true };
+}
+
 export function cloneDefaultIoniq5Config() {
   return {
     maxPrice: DEFAULT_IONIQ5_CONFIG.maxPrice,
@@ -196,8 +319,55 @@ export function sanitizeIoniq5Config(rawConfig) {
   };
 }
 
-export function normalizeWeights(weights) {
-  const entries = IONIQ5_DIMENSIONS.map((d) => [d.key, Math.max(0, Number(weights?.[d.key]) || 0)]);
+export function cloneDefaultLucidConfig() {
+  return {
+    maxPrice: DEFAULT_LUCID_CONFIG.maxPrice,
+    allowedTrims: [...DEFAULT_LUCID_CONFIG.allowedTrims],
+    hideLucidDirect: DEFAULT_LUCID_CONFIG.hideLucidDirect,
+    weights: { ...DEFAULT_LUCID_CONFIG.weights },
+  };
+}
+
+export function sanitizeLucidConfig(rawConfig) {
+  const base = cloneDefaultLucidConfig();
+  if (!rawConfig || typeof rawConfig !== 'object') return base;
+
+  const maxPrice =
+    rawConfig.maxPrice === null || rawConfig.maxPrice === ''
+      ? null
+      : Number(rawConfig.maxPrice);
+  const validMaxPrice =
+    maxPrice === null ? null : Number.isFinite(maxPrice) && maxPrice > 0 ? maxPrice : base.maxPrice;
+
+  const allowedTrims = Array.isArray(rawConfig.allowedTrims)
+    ? rawConfig.allowedTrims.filter((t) => ALL_LUCID_TRIMS.includes(t))
+    : base.allowedTrims;
+
+  const hideLucidDirect =
+    typeof rawConfig.hideLucidDirect === 'boolean'
+      ? rawConfig.hideLucidDirect
+      : base.hideLucidDirect;
+
+  const weights = { ...base.weights };
+  if (rawConfig.weights && typeof rawConfig.weights === 'object') {
+    for (const dim of LUCID_DIMENSIONS) {
+      const val = Number(rawConfig.weights[dim.key]);
+      if (Number.isFinite(val) && val >= 0) {
+        weights[dim.key] = Math.min(100, Math.round(val));
+      }
+    }
+  }
+
+  return {
+    maxPrice: validMaxPrice,
+    allowedTrims,
+    hideLucidDirect,
+    weights,
+  };
+}
+
+export function normalizeWeights(weights, dimensions = IONIQ5_DIMENSIONS) {
+  const entries = dimensions.map((d) => [d.key, Math.max(0, Number(weights?.[d.key]) || 0)]);
   const sum = entries.reduce((acc, [, v]) => acc + v, 0);
   if (sum <= 0) {
     const equal = 100 / entries.length;
@@ -206,7 +376,7 @@ export function normalizeWeights(weights) {
   return Object.fromEntries(entries.map(([k, v]) => [k, (v / sum) * 100]));
 }
 
-function getTrimSubScore(normTrim) {
+function getIoniq5TrimSubScore(normTrim) {
   switch (normTrim) {
     case 'Limited':
       return 100;
@@ -220,6 +390,21 @@ function getTrimSubScore(normTrim) {
       return 20;
     case 'SE Standard Range':
       return 0;
+    default:
+      return 0;
+  }
+}
+
+function getLucidTrimSubScore(normTrim) {
+  switch (normTrim) {
+    case 'Sapphire':
+      return 100;
+    case 'Grand Touring':
+      return 100;
+    case 'Touring':
+      return 60;
+    case 'Pure':
+      return 20;
     default:
       return 0;
   }
@@ -243,53 +428,23 @@ function minMaxHigherBetter(value, min, max) {
   return Math.max(0, Math.min(100, ((value - min) / (max - min)) * 100));
 }
 
-export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFIG) {
-  const config = sanitizeIoniq5Config(rawConfig);
-  const ioniqListings = (allListings || []).filter(isIoniq5Listing);
-  const normalizedWeights = normalizeWeights(config.weights);
-
-  const eligible = [];
-  const disqualified = [];
-
-  for (const listing of ioniqListings) {
-    const normTrim = normalizeIoniq5Trim(listing.trim);
-    const normDrivetrain = normalizeDrivetrain(listing);
-    const epa = estimateIoniq5Range(listing);
-    const msrpInfo = estimateListingMsrp(listing);
-    const reasons = [];
-
-    if (config.allowedTrims.length > 0 && !config.allowedTrims.includes(normTrim)) {
-      reasons.push(`Trim "${normTrim}" excluded`);
-    }
-    if (listing.price == null || !Number.isFinite(Number(listing.price))) {
-      reasons.push('Missing listing price');
-    } else if (config.maxPrice != null && Number(listing.price) > config.maxPrice) {
-      reasons.push(`Price $${Number(listing.price).toLocaleString()} > $${config.maxPrice.toLocaleString()} max`);
-    }
-
-    const enriched = {
-      ...listing,
-      normTrim,
-      normDrivetrain,
-      epaRange: epa.miles,
-      msrpInfo,
-    };
-
-    if (reasons.length > 0) {
-      disqualified.push({
-        ...enriched,
-        disqualifyReasons: reasons,
-      });
-    } else {
-      eligible.push(enriched);
-    }
-  }
-
+function scoreListingPool({
+  profileId,
+  profileLabel,
+  dimensions,
+  config,
+  normalizedWeights,
+  eligible,
+  disqualified,
+  getTrimScore,
+}) {
   if (eligible.length === 0) {
     return {
+      profileId,
+      profileLabel,
+      dimensions,
       config,
       normalizedWeights,
-      totalIoniq5: ioniqListings.length,
       eligibleCount: 0,
       disqualifiedCount: disqualified.length,
       ranked: [],
@@ -299,9 +454,12 @@ export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFI
         disqualified.map((d) => [
           d.vin,
           {
+            profileId,
+            profileLabel,
             eligible: false,
             disqualifyReasons: d.disqualifyReasons,
             epaRange: d.epaRange,
+            epaEstimated: d.epaEstimated,
             normTrim: d.normTrim,
             normDrivetrain: d.normDrivetrain,
             msrpInfo: d.msrpInfo,
@@ -345,7 +503,7 @@ export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFI
       price: minMaxLowerBetter(priceVal, minPrice, maxPrice),
       mileage: minMaxLowerBetter(milesVal, minMiles, maxMiles),
       range: minMaxHigherBetter(rangeVal, minRange, maxRange),
-      trim: getTrimSubScore(l.normTrim),
+      trim: getTrimScore(l.normTrim),
       year: minMaxHigherBetter(yearVal, minYear, maxYear),
       msrpSavings: minMaxHigherBetter(savingsPctVal, minSavingsPct, maxSavingsPct),
       condition: getConditionSubScore(l.condition),
@@ -354,7 +512,7 @@ export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFI
     const breakdown = {};
     let totalScore = 0;
 
-    for (const dim of IONIQ5_DIMENSIONS) {
+    for (const dim of dimensions) {
       const sub = subScores[dim.key];
       const wPct = normalizedWeights[dim.key];
       const contribution = (sub * wPct) / 100;
@@ -391,11 +549,14 @@ export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFI
   const byVin = new Map();
   for (const item of ranked) {
     byVin.set(item.vin, {
+      profileId,
+      profileLabel,
       eligible: true,
       rank: item.rank,
       isTop5: item.isTop5,
       score: item.score,
       epaRange: item.epaRange,
+      epaEstimated: item.epaEstimated,
       normTrim: item.normTrim,
       normDrivetrain: item.normDrivetrain,
       msrpInfo: item.msrpInfo,
@@ -404,9 +565,12 @@ export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFI
   }
   for (const item of disqualified) {
     byVin.set(item.vin, {
+      profileId,
+      profileLabel,
       eligible: false,
       disqualifyReasons: item.disqualifyReasons,
       epaRange: item.epaRange,
+      epaEstimated: item.epaEstimated,
       normTrim: item.normTrim,
       normDrivetrain: item.normDrivetrain,
       msrpInfo: item.msrpInfo,
@@ -414,9 +578,11 @@ export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFI
   }
 
   return {
+    profileId,
+    profileLabel,
+    dimensions,
     config,
     normalizedWeights,
-    totalIoniq5: ioniqListings.length,
     eligibleCount: ranked.length,
     disqualifiedCount: disqualified.length,
     ranked,
@@ -437,3 +603,129 @@ export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFI
     },
   };
 }
+
+export function rankIoniq5Listings(allListings, rawConfig = DEFAULT_IONIQ5_CONFIG) {
+  const config = sanitizeIoniq5Config(rawConfig);
+  const ioniqListings = (allListings || []).filter(isIoniq5Listing);
+  const normalizedWeights = normalizeWeights(config.weights, IONIQ5_DIMENSIONS);
+
+  const eligible = [];
+  const disqualified = [];
+
+  for (const listing of ioniqListings) {
+    const normTrim = normalizeIoniq5Trim(listing.trim);
+    const normDrivetrain = normalizeDrivetrain(listing);
+    const epa = estimateIoniq5Range(listing);
+    const msrpInfo = estimateListingMsrp(listing);
+    const reasons = [];
+
+    if (config.allowedTrims.length > 0 && !config.allowedTrims.includes(normTrim)) {
+      reasons.push(`Trim "${normTrim}" excluded`);
+    }
+    if (listing.price == null || !Number.isFinite(Number(listing.price))) {
+      reasons.push('Missing listing price');
+    } else if (config.maxPrice != null && Number(listing.price) > config.maxPrice) {
+      reasons.push(`Price $${Number(listing.price).toLocaleString()} > $${config.maxPrice.toLocaleString()} max`);
+    }
+
+    const enriched = {
+      ...listing,
+      normTrim,
+      normDrivetrain,
+      epaRange: epa.miles,
+      epaEstimated: epa.estimated,
+      msrpInfo,
+    };
+
+    if (reasons.length > 0) {
+      disqualified.push({
+        ...enriched,
+        disqualifyReasons: reasons,
+      });
+    } else {
+      eligible.push(enriched);
+    }
+  }
+
+  const result = scoreListingPool({
+    profileId: 'ioniq5',
+    profileLabel: 'Hyundai Ioniq 5',
+    dimensions: IONIQ5_DIMENSIONS,
+    config,
+    normalizedWeights,
+    eligible,
+    disqualified,
+    getTrimScore: getIoniq5TrimSubScore,
+  });
+
+  return {
+    ...result,
+    totalIoniq5: ioniqListings.length,
+    totalCount: ioniqListings.length,
+  };
+}
+
+export function rankLucidAirListings(allListings, rawConfig = DEFAULT_LUCID_CONFIG) {
+  const config = sanitizeLucidConfig(rawConfig);
+  const lucidListings = (allListings || []).filter(isLucidAirListing);
+  const normalizedWeights = normalizeWeights(config.weights, LUCID_DIMENSIONS);
+
+  const eligible = [];
+  const disqualified = [];
+
+  for (const listing of lucidListings) {
+    const normTrim = normalizeLucidTrim(listing.trim);
+    const normDrivetrain = normalizeDrivetrain(listing);
+    const epa = estimateLucidRange(listing);
+    const msrpInfo = estimateListingMsrp(listing);
+    const reasons = [];
+
+    if (config.hideLucidDirect && listing.source === 'lucid_direct') {
+      reasons.push('Lucid Direct import hidden (stale filter active)');
+    }
+    if (config.allowedTrims.length > 0 && !config.allowedTrims.includes(normTrim)) {
+      reasons.push(`Trim "${normTrim}" excluded`);
+    }
+    if (listing.price == null || !Number.isFinite(Number(listing.price))) {
+      reasons.push('Missing listing price');
+    } else if (config.maxPrice != null && Number(listing.price) > config.maxPrice) {
+      reasons.push(`Price $${Number(listing.price).toLocaleString()} > $${config.maxPrice.toLocaleString()} max`);
+    }
+
+    const enriched = {
+      ...listing,
+      normTrim,
+      normDrivetrain,
+      epaRange: epa.miles,
+      epaEstimated: epa.estimated,
+      msrpInfo,
+    };
+
+    if (reasons.length > 0) {
+      disqualified.push({
+        ...enriched,
+        disqualifyReasons: reasons,
+      });
+    } else {
+      eligible.push(enriched);
+    }
+  }
+
+  const result = scoreListingPool({
+    profileId: 'lucid_air',
+    profileLabel: 'Lucid Air',
+    dimensions: LUCID_DIMENSIONS,
+    config,
+    normalizedWeights,
+    eligible,
+    disqualified,
+    getTrimScore: getLucidTrimSubScore,
+  });
+
+  return {
+    ...result,
+    totalLucid: lucidListings.length,
+    totalCount: lucidListings.length,
+  };
+}
+
