@@ -1,109 +1,7 @@
 {
-  "generatedAt": "2026-12-14T04:10:55.441Z",
+  "generatedAt": "2026-12-15T10:38:34.520Z",
   "staticSnapshot": true,
   "listings": [
-    {
-      "vin": "50EA1TEA6SA009069",
-      "year": 2025,
-      "make": "Lucid",
-      "model": "Air",
-      "trim": "Touring",
-      "body_style": "Car",
-      "drivetrain": "AWD",
-      "fuel": "Electric",
-      "exterior_color": "Zenith Red Metallic",
-      "interior_color": "Mojave in Lucid Black and Graphite",
-      "price": 47498,
-      "previous_price": 47998,
-      "base_msrp": 78900,
-      "miles": 22626,
-      "condition": "used",
-      "dealer": "Lucid Westfield Valley Fair Studio",
-      "city": "San Jose",
-      "state": "CA",
-      "zip": "95050",
-      "vdp_url": "https://www.autolist.com/lucid-air#vin=50EA1TEA6SA009069",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA6SA009069&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1TEA6SA009069-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:08.690Z",
-      "last_seen_at": "2026-12-13T05:06:25.469Z",
-      "updated_at": "2026-12-13T05:06:25.469Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 47998,
-          "recordedAt": "2026-08-01 14:15:22"
-        },
-        {
-          "price": 47498,
-          "recordedAt": "2026-12-11T06:26:57.633Z"
-        }
-      ]
-    },
-    {
-      "vin": "50EA1TEA8SA005878",
-      "year": 2025,
-      "make": "Lucid",
-      "model": "Air",
-      "trim": "Touring",
-      "body_style": "Car",
-      "drivetrain": "AWD",
-      "fuel": "Electric",
-      "exterior_color": "Gray",
-      "interior_color": "Black",
-      "price": 47159,
-      "previous_price": 48772,
-      "base_msrp": 78900,
-      "miles": 4600,
-      "condition": "used",
-      "dealer": "Honda of Oakland",
-      "city": "Oakland",
-      "state": "CA",
-      "zip": "94611",
-      "vdp_url": "https://www.cardinaleway.com/viewdetails/used/50ea1tea8sa005878/2025-lucid-air-4dr-car",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA8SA005878&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1TEA8SA005878-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-23T11:10:53.047Z",
-      "last_seen_at": "2026-12-13T05:06:25.468Z",
-      "updated_at": "2026-12-13T05:06:25.468Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 49987,
-          "recordedAt": "2026-10-07 14:01:01"
-        },
-        {
-          "price": 49159,
-          "recordedAt": "2026-11-26T22:10:01.669Z"
-        },
-        {
-          "price": 49072,
-          "recordedAt": "2026-12-01T03:38:35.149Z"
-        },
-        {
-          "price": 49159,
-          "recordedAt": "2026-12-02T11:38:05.189Z"
-        },
-        {
-          "price": 48859,
-          "recordedAt": "2026-12-06T21:07:50.320Z"
-        },
-        {
-          "price": 48772,
-          "recordedAt": "2026-12-08T02:49:49.711Z"
-        },
-        {
-          "price": 47159,
-          "recordedAt": "2026-12-13T05:06:25.468Z"
-        }
-      ]
-    },
     {
       "vin": "50EA1TEAXSA008040",
       "year": 2025,
@@ -113,14 +11,14 @@
       "body_style": "Car",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Stellar White Metallic",
+      "exterior_color": "White",
       "interior_color": "Black",
-      "price": 44617,
-      "previous_price": 44580,
+      "price": 44580,
+      "previous_price": 44617,
       "base_msrp": 78900,
       "miles": 13378,
       "condition": "used",
-      "dealer": "Stevens Creek Toyota",
+      "dealer": "Alfa Romeo of San Jose",
       "city": "San Jose",
       "state": "CA",
       "zip": "95129",
@@ -131,8 +29,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:08.689Z",
-      "last_seen_at": "2026-12-13T05:06:25.467Z",
-      "updated_at": "2026-12-13T05:06:25.467Z",
+      "last_seen_at": "2026-12-15T10:38:34.282Z",
+      "updated_at": "2026-12-15T10:38:34.282Z",
       "removed_at": null,
       "price_history": [
         {
@@ -190,11 +88,15 @@
         {
           "price": 44617,
           "recordedAt": "2026-12-13T05:06:25.184Z"
+        },
+        {
+          "price": 44580,
+          "recordedAt": "2026-12-15T10:38:33.884Z"
         }
       ]
     },
     {
-      "vin": "50EA1TEA2SA005830",
+      "vin": "50EA1TEA6SA009069",
       "year": 2025,
       "make": "Lucid",
       "model": "Air",
@@ -202,31 +104,100 @@
       "body_style": "Car",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Black",
-      "interior_color": "Black",
-      "price": 43084,
-      "previous_price": null,
+      "exterior_color": "Zenith Red Metallic",
+      "interior_color": "Mojave in Lucid Black and Graphite",
+      "price": 47498,
+      "previous_price": 47998,
       "base_msrp": 78900,
-      "miles": 22621,
+      "miles": 22626,
       "condition": "used",
-      "dealer": "Ever Cars SF",
-      "city": "San Francisco",
+      "dealer": "Lucid Westfield Valley Fair Studio",
+      "city": "San Jose",
       "state": "CA",
-      "zip": "94103",
-      "vdp_url": "https://www.carfax.com/vehicle/50EA1TEA2SA005830",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA2SA005830&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1TEA2SA005830-1.jpg",
+      "zip": "95050",
+      "vdp_url": "https://www.autolist.com/lucid-air#vin=50EA1TEA6SA009069",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA6SA009069&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1TEA6SA009069-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-13T05:06:25.468Z",
-      "last_seen_at": "2026-12-13T05:06:25.468Z",
-      "updated_at": "2026-12-13T05:06:25.467Z",
+      "first_seen_at": "2026-11-14T02:40:08.690Z",
+      "last_seen_at": "2026-12-15T10:38:34.282Z",
+      "updated_at": "2026-12-15T10:38:34.282Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 43084,
-          "recordedAt": "2026-12-10 08:00:00"
+          "price": 47998,
+          "recordedAt": "2026-08-01 14:15:22"
+        },
+        {
+          "price": 47498,
+          "recordedAt": "2026-12-11T06:26:57.633Z"
+        }
+      ]
+    },
+    {
+      "vin": "50EA1TEA8SA005878",
+      "year": 2025,
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Touring",
+      "body_style": "Car",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Gray",
+      "interior_color": "Black",
+      "price": 47072,
+      "previous_price": 47159,
+      "base_msrp": 78900,
+      "miles": 4600,
+      "condition": "used",
+      "dealer": "Honda of Oakland",
+      "city": "Oakland",
+      "state": "CA",
+      "zip": "94611",
+      "vdp_url": "https://www.cardinaleway.com/viewdetails/used/50ea1tea8sa005878/2025-lucid-air-4dr-car",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA8SA005878&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1TEA8SA005878-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-23T11:10:53.047Z",
+      "last_seen_at": "2026-12-15T10:38:34.282Z",
+      "updated_at": "2026-12-15T10:38:34.282Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 49987,
+          "recordedAt": "2026-10-07 14:01:01"
+        },
+        {
+          "price": 49159,
+          "recordedAt": "2026-11-26T22:10:01.669Z"
+        },
+        {
+          "price": 49072,
+          "recordedAt": "2026-12-01T03:38:35.149Z"
+        },
+        {
+          "price": 49159,
+          "recordedAt": "2026-12-02T11:38:05.189Z"
+        },
+        {
+          "price": 48859,
+          "recordedAt": "2026-12-06T21:07:50.320Z"
+        },
+        {
+          "price": 48772,
+          "recordedAt": "2026-12-08T02:49:49.711Z"
+        },
+        {
+          "price": 47159,
+          "recordedAt": "2026-12-13T05:06:25.468Z"
+        },
+        {
+          "price": 47072,
+          "recordedAt": "2026-12-15T10:38:34.282Z"
         }
       ]
     },
@@ -239,14 +210,14 @@
       "body_style": "Car",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "White",
-      "interior_color": "Black",
+      "exterior_color": "Stellar White Metallic",
+      "interior_color": "Mojave in Lucid Black and Graphite",
       "price": 46152,
       "previous_price": 46065,
       "base_msrp": 78900,
       "miles": 12014,
       "condition": "used",
-      "dealer": "Watsonville Cadillac",
+      "dealer": "Watsonville GMC",
       "city": "Watsonville",
       "state": "CA",
       "zip": "95076",
@@ -257,8 +228,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:08.689Z",
-      "last_seen_at": "2026-12-13T05:06:25.466Z",
-      "updated_at": "2026-12-13T05:06:25.466Z",
+      "last_seen_at": "2026-12-15T10:38:34.281Z",
+      "updated_at": "2026-12-15T10:38:34.281Z",
       "removed_at": null,
       "price_history": [
         {
@@ -296,8 +267,8 @@
       "body_style": "Car",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Red",
-      "interior_color": "No Color",
+      "exterior_color": "Zenith Red Metallic",
+      "interior_color": "Black",
       "price": 46117,
       "previous_price": null,
       "base_msrp": 78900,
@@ -314,8 +285,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-13T05:06:25.465Z",
-      "last_seen_at": "2026-12-13T05:06:25.465Z",
-      "updated_at": "2026-12-13T05:06:25.465Z",
+      "last_seen_at": "2026-12-15T10:38:34.281Z",
+      "updated_at": "2026-12-15T10:38:34.281Z",
       "removed_at": null,
       "price_history": [
         {
@@ -325,7 +296,7 @@
       ]
     },
     {
-      "vin": "50EA1TEA5SA001643",
+      "vin": "50EA1TEA2SA005830",
       "year": 2025,
       "make": "Lucid",
       "model": "Air",
@@ -333,68 +304,31 @@
       "body_style": "Car",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Gray",
-      "interior_color": "Gray",
-      "price": 43940,
+      "exterior_color": "Infinite Black Metallic",
+      "interior_color": "Black",
+      "price": 43084,
       "previous_price": null,
       "base_msrp": 78900,
-      "miles": 18472,
+      "miles": 22621,
       "condition": "used",
-      "dealer": "Anaheim Pre Owned Cars",
-      "city": "West Covina",
+      "dealer": "Ever Cars",
+      "city": "San Francisco",
       "state": "CA",
-      "zip": "91790",
-      "vdp_url": "https://www.pluginauto.com/pre-owned-cars/detail/x/1626826",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA5SA001643&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1TEA5SA001643-1.jpg",
+      "zip": "94103",
+      "vdp_url": "https://www.carfax.com/vehicle/50EA1TEA2SA005830",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA2SA005830&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1TEA2SA005830-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-06T21:07:50.121Z",
-      "last_seen_at": "2026-12-13T05:06:25.189Z",
-      "updated_at": "2026-12-13T05:06:25.189Z",
+      "first_seen_at": "2026-12-13T05:06:25.468Z",
+      "last_seen_at": "2026-12-15T10:38:34.281Z",
+      "updated_at": "2026-12-15T10:38:34.281Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 43940,
-          "recordedAt": "2026-12-02 17:00:12"
-        }
-      ]
-    },
-    {
-      "vin": "50EA1TEA7SA005032",
-      "year": 2025,
-      "make": "Lucid",
-      "model": "Air",
-      "trim": "Touring",
-      "body_style": "Car",
-      "drivetrain": "AWD",
-      "fuel": "Electric",
-      "exterior_color": "Black",
-      "interior_color": "Tahoe in Lucid Black and Saddle premium leather",
-      "price": 39888,
-      "previous_price": null,
-      "base_msrp": 78900,
-      "miles": 35471,
-      "condition": "used",
-      "dealer": "Platinum Auto Haus",
-      "city": "Redondo Beach",
-      "state": "CA",
-      "zip": "90277",
-      "vdp_url": "https://www.autolist.com/lucid-air#vin=50EA1TEA7SA005032",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA7SA005032&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1TEA7SA005032-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:07.776Z",
-      "last_seen_at": "2026-12-13T05:06:25.187Z",
-      "updated_at": "2026-12-13T05:06:25.187Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 39888,
-          "recordedAt": "2026-10-21 08:48:13"
+          "price": 43084,
+          "recordedAt": "2026-12-10 08:00:00"
         }
       ]
     },
@@ -409,8 +343,8 @@
       "fuel": "Electric",
       "exterior_color": "Gray",
       "interior_color": "Brown",
-      "price": 43588,
-      "previous_price": null,
+      "price": 41888,
+      "previous_price": 43588,
       "base_msrp": 78900,
       "miles": 18686,
       "condition": "used",
@@ -425,18 +359,22 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:07.776Z",
-      "last_seen_at": "2026-12-13T05:06:25.187Z",
-      "updated_at": "2026-12-13T05:06:25.187Z",
+      "last_seen_at": "2026-12-15T10:38:33.885Z",
+      "updated_at": "2026-12-15T10:38:33.885Z",
       "removed_at": null,
       "price_history": [
         {
           "price": 43588,
           "recordedAt": "2026-10-31 16:17:06"
+        },
+        {
+          "price": 41888,
+          "recordedAt": "2026-12-15T10:38:33.885Z"
         }
       ]
     },
     {
-      "vin": "50EA1TEA1SA007584",
+      "vin": "50EA1TEA7SA005032",
       "year": 2025,
       "make": "Lucid",
       "model": "Air",
@@ -444,104 +382,35 @@
       "body_style": "Car",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Gray",
-      "interior_color": "Brown",
-      "price": 47850,
-      "previous_price": 47930,
+      "exterior_color": "Black",
+      "interior_color": "Tahoe in Lucid Black and Saddle premium leather",
+      "price": 38488,
+      "previous_price": 39888,
       "base_msrp": 78900,
-      "miles": 6560,
+      "miles": 35471,
       "condition": "used",
-      "dealer": "Alsbou Motors Riverside",
-      "city": "Riverside",
+      "dealer": "Platinum Auto Haus",
+      "city": "Redondo Beach",
       "state": "CA",
-      "zip": "92504",
-      "vdp_url": "https://www.autolist.com/lucid-air#vin=50EA1TEA1SA007584",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA1SA007584&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1TEA1SA007584-1.jpg",
+      "zip": "90277",
+      "vdp_url": "https://www.autolist.com/lucid-air#vin=50EA1TEA7SA005032",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA7SA005032&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1TEA7SA005032-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:07.773Z",
-      "last_seen_at": "2026-12-13T05:06:25.186Z",
-      "updated_at": "2026-12-13T05:06:25.186Z",
+      "first_seen_at": "2026-11-14T02:40:07.776Z",
+      "last_seen_at": "2026-12-15T10:38:33.884Z",
+      "updated_at": "2026-12-15T10:38:33.884Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 47930,
-          "recordedAt": "2026-08-28 11:49:30"
+          "price": 39888,
+          "recordedAt": "2026-10-21 08:48:13"
         },
         {
-          "price": 47850,
-          "recordedAt": "2026-11-15T19:16:28.387Z"
-        },
-        {
-          "price": 47930,
-          "recordedAt": "2026-12-01T03:38:34.812Z"
-        },
-        {
-          "price": 47850,
-          "recordedAt": "2026-12-02T11:38:04.393Z"
-        },
-        {
-          "price": 47930,
-          "recordedAt": "2026-12-08T02:49:49.430Z"
-        },
-        {
-          "price": 47850,
-          "recordedAt": "2026-12-13T05:06:25.186Z"
-        }
-      ]
-    },
-    {
-      "vin": "50EA1PGA6SA001400",
-      "year": 2025,
-      "make": "Lucid",
-      "model": "Air",
-      "trim": "Pure",
-      "body_style": "Car",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Gray",
-      "interior_color": "Black",
-      "price": 38599,
-      "previous_price": 38514,
-      "base_msrp": 69900,
-      "miles": 9739,
-      "condition": "used",
-      "dealer": "Ever Cars CM",
-      "city": "Costa Mesa",
-      "state": "CA",
-      "zip": "92626",
-      "vdp_url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de2f4a5b75d9f10a86d1a7aa8456667d7bf679e22fa683c1ec4d54708e2d8062b834a85059b995645e88b682c2b167dc43932fbc8f17f0542595ccb550fab93f2dcfb7f16011f22412ebedeee38685f0721f74c31246e538ff42db94d2ceb09e6950fb15e40f90d9a2a0fa486f173a58cc4/?pl=93&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1PGA6SA001400&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1PGA6SA001400-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-19T21:14:09.049Z",
-      "last_seen_at": "2026-12-13T05:06:25.185Z",
-      "updated_at": "2026-12-13T05:06:25.185Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 38888,
-          "recordedAt": "2026-11-17 08:00:00"
-        },
-        {
-          "price": 38973,
-          "recordedAt": "2026-11-21T19:58:22.156Z"
-        },
-        {
-          "price": 38599,
-          "recordedAt": "2026-11-22T20:12:11.590Z"
-        },
-        {
-          "price": 38514,
-          "recordedAt": "2026-12-10T03:58:16.472Z"
-        },
-        {
-          "price": 38599,
-          "recordedAt": "2026-12-13T05:06:25.185Z"
+          "price": 38488,
+          "recordedAt": "2026-12-15T10:38:33.884Z"
         }
       ]
     },
@@ -572,8 +441,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-28T20:47:51.610Z",
-      "last_seen_at": "2026-12-13T05:06:25.185Z",
-      "updated_at": "2026-12-13T05:06:25.185Z",
+      "last_seen_at": "2026-12-15T10:38:33.884Z",
+      "updated_at": "2026-12-15T10:38:33.884Z",
       "removed_at": null,
       "price_history": [
         {
@@ -599,149 +468,6 @@
         {
           "price": 46162,
           "recordedAt": "2026-12-13T05:06:25.185Z"
-        }
-      ]
-    },
-    {
-      "vin": "50EA1PGA8TA048784",
-      "year": 2026,
-      "make": "Lucid",
-      "model": "Air",
-      "trim": "Pure",
-      "body_style": "Sedan",
-      "drivetrain": "",
-      "fuel": "Electric",
-      "exterior_color": "White",
-      "interior_color": "Black",
-      "price": 47849,
-      "previous_price": null,
-      "base_msrp": 70900,
-      "miles": 8606,
-      "condition": "used",
-      "dealer": "BMW of Murrieta",
-      "city": "Murrieta",
-      "state": "CA",
-      "zip": "92562",
-      "vdp_url": "https://bmwofmiddleburgheights.com/used/Lucid/2026-Lucid-Air-36a3695dac181a0ee13b525467dd3e93.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1PGA8TA048784&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1PGA8TA048784-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-13T05:06:25.183Z",
-      "last_seen_at": "2026-12-13T05:06:25.183Z",
-      "updated_at": "2026-12-13T05:06:25.183Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 47849,
-          "recordedAt": "2026-12-13 03:54:05"
-        }
-      ]
-    },
-    {
-      "vin": "50EA1TEA8SA009946",
-      "year": 2025,
-      "make": "Lucid",
-      "model": "Air",
-      "trim": "Touring",
-      "body_style": "Car",
-      "drivetrain": "AWD",
-      "fuel": "Electric",
-      "exterior_color": "Fathom Blue Metallic",
-      "interior_color": "mojave",
-      "price": 45481,
-      "previous_price": 45653,
-      "base_msrp": 78900,
-      "miles": 11875,
-      "condition": "used",
-      "dealer": "BP Ford of Long Beach",
-      "city": "Long Beach",
-      "state": "CA",
-      "zip": "90815",
-      "vdp_url": "https://bpfordoflongbeach.com/used/Lucid/2025-Lucid-Air-155cd974ac18583511ff7a66a6ac16e2.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA8SA009946&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1TEA8SA009946-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-26T22:10:01.352Z",
-      "last_seen_at": "2026-12-13T05:06:25.182Z",
-      "updated_at": "2026-12-13T05:06:25.182Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 45800,
-          "recordedAt": "2026-11-25 00:00:00"
-        },
-        {
-          "price": 45922,
-          "recordedAt": "2026-11-28T20:47:51.605Z"
-        },
-        {
-          "price": 45972,
-          "recordedAt": "2026-12-01T03:38:34.812Z"
-        },
-        {
-          "price": 45922,
-          "recordedAt": "2026-12-03T15:41:35.955Z"
-        },
-        {
-          "price": 45972,
-          "recordedAt": "2026-12-08T02:49:49.430Z"
-        },
-        {
-          "price": 45653,
-          "recordedAt": "2026-12-11T06:26:57.630Z"
-        },
-        {
-          "price": 45481,
-          "recordedAt": "2026-12-13T05:06:25.182Z"
-        }
-      ]
-    },
-    {
-      "vin": "50EA1PGA4SA005316",
-      "year": 2025,
-      "make": "Lucid",
-      "model": "Air",
-      "trim": "Pure",
-      "body_style": "Car",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Black",
-      "interior_color": "Brown",
-      "price": 35996,
-      "previous_price": 36168,
-      "base_msrp": 69900,
-      "miles": 21356,
-      "condition": "used",
-      "dealer": "Chevrolet of Carson",
-      "city": "Carson",
-      "state": "CA",
-      "zip": "90810",
-      "vdp_url": "https://chevyofcarson.com/electric-used/Lucid/2025-Lucid-Air-39b63a84ac18119335225975a8b4aedc.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1PGA4SA005316&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/50EA1PGA4SA005316-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-03T15:41:35.952Z",
-      "last_seen_at": "2026-12-13T05:06:25.182Z",
-      "updated_at": "2026-12-13T05:06:25.182Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 35996,
-          "recordedAt": "2026-12-02 00:00:00"
-        },
-        {
-          "price": 36168,
-          "recordedAt": "2026-12-08T02:49:49.428Z"
-        },
-        {
-          "price": 35996,
-          "recordedAt": "2026-12-13T05:06:25.182Z"
         }
       ]
     },
@@ -772,8 +498,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:07.775Z",
-      "last_seen_at": "2026-12-13T05:06:25.181Z",
-      "updated_at": "2026-12-13T05:06:25.181Z",
+      "last_seen_at": "2026-12-15T10:38:33.883Z",
+      "updated_at": "2026-12-15T10:38:33.883Z",
       "removed_at": null,
       "price_history": [
         {
@@ -813,13 +539,188 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-06T21:07:50.120Z",
-      "last_seen_at": "2026-12-13T05:06:25.180Z",
-      "updated_at": "2026-12-13T05:06:25.180Z",
+      "last_seen_at": "2026-12-15T10:38:33.883Z",
+      "updated_at": "2026-12-15T10:38:33.883Z",
       "removed_at": null,
       "price_history": [
         {
           "price": 37450,
           "recordedAt": "2026-11-11 17:01:43"
+        }
+      ]
+    },
+    {
+      "vin": "50EA1TEA1SA007584",
+      "year": 2025,
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Touring",
+      "body_style": "Car",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Quantum Grey Metallic",
+      "interior_color": "Gray",
+      "price": 47850,
+      "previous_price": 47930,
+      "base_msrp": 78900,
+      "miles": 6560,
+      "condition": "used",
+      "dealer": "Alsbou Motors - Riverside",
+      "city": "Riverside",
+      "state": "CA",
+      "zip": "92504",
+      "vdp_url": "https://www.autolist.com/lucid-air#vin=50EA1TEA1SA007584",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA1SA007584&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1TEA1SA007584-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T02:40:07.773Z",
+      "last_seen_at": "2026-12-15T10:38:33.882Z",
+      "updated_at": "2026-12-15T10:38:33.882Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 47930,
+          "recordedAt": "2026-08-28 11:49:30"
+        },
+        {
+          "price": 47850,
+          "recordedAt": "2026-11-15T19:16:28.387Z"
+        },
+        {
+          "price": 47930,
+          "recordedAt": "2026-12-01T03:38:34.812Z"
+        },
+        {
+          "price": 47850,
+          "recordedAt": "2026-12-02T11:38:04.393Z"
+        },
+        {
+          "price": 47930,
+          "recordedAt": "2026-12-08T02:49:49.430Z"
+        },
+        {
+          "price": 47850,
+          "recordedAt": "2026-12-13T05:06:25.186Z"
+        }
+      ]
+    },
+    {
+      "vin": "50EA1PGA6SA001400",
+      "year": 2025,
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Pure",
+      "body_style": "Car",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Quantum Grey Metallic",
+      "interior_color": "Black",
+      "price": 38599,
+      "previous_price": 38514,
+      "base_msrp": 69900,
+      "miles": 9739,
+      "condition": "used",
+      "dealer": "Ever Cars Costa Mesa",
+      "city": "Costa Mesa",
+      "state": "CA",
+      "zip": "92626",
+      "vdp_url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de2f4a5b75d9f10a86d1a7aa8456667d7bf679e22fa683c1ec4d54708e2d8062b834a85059b995645e88b682c2b167dc43932fbc8f17f0542595ccb550fab93f2dcfb7f16011f22412ebedeee38685f0721f74c31246e538ff42db94d2ceb09e6950fb15e40f90d9a2a0fa486f173a58cc4/?pl=93&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1PGA6SA001400&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1PGA6SA001400-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-19T21:14:09.049Z",
+      "last_seen_at": "2026-12-15T10:38:33.882Z",
+      "updated_at": "2026-12-15T10:38:33.882Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 38888,
+          "recordedAt": "2026-11-17 08:00:00"
+        },
+        {
+          "price": 38973,
+          "recordedAt": "2026-11-21T19:58:22.156Z"
+        },
+        {
+          "price": 38599,
+          "recordedAt": "2026-11-22T20:12:11.590Z"
+        },
+        {
+          "price": 38514,
+          "recordedAt": "2026-12-10T03:58:16.472Z"
+        },
+        {
+          "price": 38599,
+          "recordedAt": "2026-12-13T05:06:25.185Z"
+        }
+      ]
+    },
+    {
+      "vin": "50EA1TEA8SA009946",
+      "year": 2025,
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Touring",
+      "body_style": "Car",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Fathom Blue Metallic",
+      "interior_color": "Mojave in Lucid Black and Graphite",
+      "price": 45653,
+      "previous_price": 45481,
+      "base_msrp": 78900,
+      "miles": 11875,
+      "condition": "used",
+      "dealer": "BP Ford of Long Beach",
+      "city": "Long Beach",
+      "state": "CA",
+      "zip": "90815",
+      "vdp_url": "https://bpfordoflongbeach.com/used/Lucid/2025-Lucid-Air-155cd974ac18583511ff7a66a6ac16e2.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA8SA009946&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1TEA8SA009946-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-26T22:10:01.352Z",
+      "last_seen_at": "2026-12-15T10:38:33.882Z",
+      "updated_at": "2026-12-15T10:38:33.882Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 45800,
+          "recordedAt": "2026-11-25 00:00:00"
+        },
+        {
+          "price": 45922,
+          "recordedAt": "2026-11-28T20:47:51.605Z"
+        },
+        {
+          "price": 45972,
+          "recordedAt": "2026-12-01T03:38:34.812Z"
+        },
+        {
+          "price": 45922,
+          "recordedAt": "2026-12-03T15:41:35.955Z"
+        },
+        {
+          "price": 45972,
+          "recordedAt": "2026-12-08T02:49:49.430Z"
+        },
+        {
+          "price": 45653,
+          "recordedAt": "2026-12-11T06:26:57.630Z"
+        },
+        {
+          "price": 45481,
+          "recordedAt": "2026-12-13T05:06:25.182Z"
+        },
+        {
+          "price": 45653,
+          "recordedAt": "2026-12-15T10:38:33.882Z"
         }
       ]
     },
@@ -832,26 +733,26 @@
       "body_style": "Car",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "",
-      "interior_color": "mojave",
+      "exterior_color": "Red",
+      "interior_color": "Mojave in Lucid Black and Graphite leatherette",
       "price": 39299,
       "previous_price": null,
       "base_msrp": 69900,
       "miles": 10132,
       "condition": "used",
-      "dealer": "Hyundai Of Las Vegas",
+      "dealer": "Genesis Of Las Vegas",
       "city": "Las Vegas",
       "state": "NV",
       "zip": "89117",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Lucid/2025-Lucid-Air-6d316311ac184a90516c63a681bec8f4.htm",
+      "vdp_url": "https://hyundaioflasvegas.com/used/Lucid/2025-Lucid-Air-6d316311ac184a90516c63a681bec8f4.htm",
       "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1PGA5SA003297&partner=FRD_2",
       "primary_image": "https://retail.photos.vin/50EA1PGA5SA003297-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-13T05:06:25.179Z",
-      "last_seen_at": "2026-12-13T05:06:25.179Z",
-      "updated_at": "2026-12-13T05:06:25.179Z",
+      "last_seen_at": "2026-12-15T10:38:33.882Z",
+      "updated_at": "2026-12-15T10:38:33.882Z",
       "removed_at": null,
       "price_history": [
         {
@@ -861,113 +762,129 @@
       ]
     },
     {
-      "vin": "7YAKR4DA9SY000875",
+      "vin": "50EA1PGA4SA005316",
       "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "Limited",
-      "body_style": "SUV",
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Pure",
+      "body_style": "Car",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Black",
+      "exterior_color": "Unspecified",
       "interior_color": "Black",
-      "price": 40998,
-      "previous_price": null,
-      "base_msrp": 54300,
-      "miles": 5197,
+      "price": 36168,
+      "previous_price": 35996,
+      "base_msrp": 69900,
+      "miles": 21356,
       "condition": "used",
-      "dealer": "CarMax - Serramonte",
-      "city": "Colma",
+      "dealer": "Chevrolet of Carson",
+      "city": "Carson",
       "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.carmax.com/car/29288388",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA9SY000875&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DA9SY000875-1.jpg",
+      "zip": "90810",
+      "vdp_url": "https://chevyofcarson.com/electric-used/Lucid/2025-Lucid-Air-39b63a84ac18119335225975a8b4aedc.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1PGA4SA005316&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1PGA4SA005316-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:01.582Z",
-      "last_seen_at": "2026-12-13T05:06:24.879Z",
-      "updated_at": "2026-12-13T05:06:24.879Z",
+      "first_seen_at": "2026-12-03T15:41:35.952Z",
+      "last_seen_at": "2026-12-15T10:38:33.881Z",
+      "updated_at": "2026-12-15T10:38:33.881Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 40998,
-          "recordedAt": "2026-11-01 01:06:46"
+          "price": 35996,
+          "recordedAt": "2026-12-02 00:00:00"
+        },
+        {
+          "price": 36168,
+          "recordedAt": "2026-12-08T02:49:49.428Z"
+        },
+        {
+          "price": 35996,
+          "recordedAt": "2026-12-13T05:06:25.182Z"
+        },
+        {
+          "price": 36168,
+          "recordedAt": "2026-12-15T10:38:33.881Z"
         }
       ]
     },
     {
-      "vin": "7YAKN4DA0SY029886",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
+      "vin": "50EA1PGA8TA048784",
+      "year": 2026,
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Pure",
+      "body_style": "Car",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Cloud",
-      "interior_color": "Charcoal",
-      "price": 35999,
-      "previous_price": null,
-      "base_msrp": 49600,
-      "miles": 7021,
+      "exterior_color": "White",
+      "interior_color": "Black",
+      "price": 49163,
+      "previous_price": 47849,
+      "base_msrp": 70900,
+      "miles": 8606,
       "condition": "used",
-      "dealer": "Bob's Fine Cars",
-      "city": "Eureka",
+      "dealer": "BMW of Murrieta",
+      "city": "Murrieta",
       "state": "CA",
-      "zip": "95501",
-      "vdp_url": "https://www.bobsfinecars.com/inventory/HYUNDAI/IONIQ%205/6171/",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0SY029886&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA0SY029886-1.jpg",
+      "zip": "92562",
+      "vdp_url": "https://www.rickhendrickhonda.com/inventory/used-2026-lucid-air-pure-rwd-sedan-50ea1pga8ta048784/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1PGA8TA048784&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1PGA8TA048784-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-15T19:16:28.113Z",
-      "last_seen_at": "2026-12-13T05:06:24.879Z",
-      "updated_at": "2026-12-13T05:06:24.879Z",
+      "first_seen_at": "2026-12-13T05:06:25.183Z",
+      "last_seen_at": "2026-12-15T10:38:33.881Z",
+      "updated_at": "2026-12-15T10:38:33.881Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 35999,
-          "recordedAt": "2026-11-15 05:45:52"
+          "price": 47849,
+          "recordedAt": "2026-12-13 03:54:05"
+        },
+        {
+          "price": 49163,
+          "recordedAt": "2026-12-15T10:38:33.881Z"
         }
       ]
     },
     {
-      "vin": "7YAKR4DA0TY056477",
+      "vin": "7YAKM4DA6TY060502",
       "year": 2026,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "Limited",
+      "trim": "SE",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
       "exterior_color": "Gray",
       "interior_color": "Black",
-      "price": 45998,
+      "price": 33998,
       "previous_price": null,
-      "base_msrp": 45075,
-      "miles": 5890,
+      "base_msrp": 37500,
+      "miles": 226,
       "condition": "used",
-      "dealer": "CarMax Pleasanton",
-      "city": "Pleasanton",
+      "dealer": "CarMax Sacramento/Roseville",
+      "city": "Roseville",
       "state": "CA",
-      "zip": "94588",
-      "vdp_url": "https://www.carmax.com/car/70379844",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA0TY056477&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DA0TY056477-1.jpg",
+      "zip": "95661",
+      "vdp_url": "https://www.carmax.com/car/29288762",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA6TY060502&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKM4DA6TY060502-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-04T21:24:01.693Z",
-      "last_seen_at": "2026-12-13T05:06:24.878Z",
-      "updated_at": "2026-12-13T05:06:24.878Z",
+      "first_seen_at": "2026-11-26T22:09:59.950Z",
+      "last_seen_at": "2026-12-15T10:38:33.391Z",
+      "updated_at": "2026-12-15T10:38:33.391Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 45998,
-          "recordedAt": "2026-12-04 01:53:17"
+          "price": 33998,
+          "recordedAt": "2026-11-24 00:00:00"
         }
       ]
     },
@@ -998,8 +915,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-06T21:07:49.683Z",
-      "last_seen_at": "2026-12-13T05:06:24.877Z",
-      "updated_at": "2026-12-13T05:06:24.877Z",
+      "last_seen_at": "2026-12-15T10:38:33.391Z",
+      "updated_at": "2026-12-15T10:38:33.391Z",
       "removed_at": null,
       "price_history": [
         {
@@ -1013,6 +930,112 @@
         {
           "price": 41998,
           "recordedAt": "2026-12-11T06:26:57.306Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKRDDC5SY008215",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited",
+      "body_style": "SUV",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Blue",
+      "interior_color": "Black",
+      "price": 42599,
+      "previous_price": 42584,
+      "base_msrp": 58200,
+      "miles": 8960,
+      "condition": "used",
+      "dealer": "Ever Cars SF",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94103",
+      "vdp_url": "#2114246627345302943",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC5SY008215&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKRDDC5SY008215-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T02:40:04.136Z",
+      "last_seen_at": "2026-12-15T10:38:33.390Z",
+      "updated_at": "2026-12-15T10:38:33.390Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 42799,
+          "recordedAt": "2026-11-05 19:46:43"
+        },
+        {
+          "price": 42784,
+          "recordedAt": "2026-11-23T11:10:51.562Z"
+        },
+        {
+          "price": 42799,
+          "recordedAt": "2026-11-24T22:56:21.915Z"
+        },
+        {
+          "price": 42784,
+          "recordedAt": "2026-12-01T03:38:34.314Z"
+        },
+        {
+          "price": 42799,
+          "recordedAt": "2026-12-03T15:41:35.410Z"
+        },
+        {
+          "price": 42784,
+          "recordedAt": "2026-12-08T02:49:48.869Z"
+        },
+        {
+          "price": 42799,
+          "recordedAt": "2026-12-10T03:58:15.727Z"
+        },
+        {
+          "price": 42584,
+          "recordedAt": "2026-12-13T05:06:24.557Z"
+        },
+        {
+          "price": 42599,
+          "recordedAt": "2026-12-15T10:38:33.390Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKR4DA0TY056477",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Gray",
+      "interior_color": "Black",
+      "price": 45998,
+      "previous_price": null,
+      "base_msrp": 45075,
+      "miles": 5890,
+      "condition": "used",
+      "dealer": "CarMax Pleasanton",
+      "city": "Pleasanton",
+      "state": "CA",
+      "zip": "94588",
+      "vdp_url": "https://www.carmax.com/car/70379844",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA0TY056477&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DA0TY056477-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-04T21:24:01.693Z",
+      "last_seen_at": "2026-12-15T10:38:33.390Z",
+      "updated_at": "2026-12-15T10:38:33.390Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 45998,
+          "recordedAt": "2026-12-04 01:53:17"
         }
       ]
     },
@@ -1043,8 +1066,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-11T06:26:57.305Z",
-      "last_seen_at": "2026-12-13T05:06:24.877Z",
-      "updated_at": "2026-12-13T05:06:24.877Z",
+      "last_seen_at": "2026-12-15T10:38:33.390Z",
+      "updated_at": "2026-12-15T10:38:33.390Z",
       "removed_at": null,
       "price_history": [
         {
@@ -1054,39 +1077,270 @@
       ]
     },
     {
-      "vin": "7YAKM4DAXTY046084",
-      "year": 2026,
+      "vin": "7YAKRDDC2SY011394",
+      "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "SE",
+      "trim": "Limited",
       "body_style": "SUV",
-      "drivetrain": "RWD",
+      "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Gray",
-      "interior_color": "Black",
-      "price": 28990,
-      "previous_price": null,
-      "base_msrp": 37500,
-      "miles": 24852,
+      "exterior_color": "White",
+      "interior_color": "Green",
+      "price": 41199,
+      "previous_price": 41184,
+      "base_msrp": 58200,
+      "miles": 12705,
       "condition": "used",
-      "dealer": "Carvana",
-      "city": "Sacramento",
+      "dealer": "Ever Cars SF",
+      "city": "San Francisco",
       "state": "CA",
-      "zip": "95823",
-      "vdp_url": "https://www.carvana.com/vehicle/4907649",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?partner=CVN_0&vin=7YAKM4DAXTY046084",
-      "primary_image": "https://retail.photos.vin/7YAKM4DAXTY046084-1.jpg",
+      "zip": "94103",
+      "vdp_url": "https://www.autolist.com/hyundai-ioniq+5#vin=7YAKRDDC2SY011394",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC2SY011394&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKRDDC2SY011394-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-15T19:16:27.850Z",
-      "last_seen_at": "2026-12-13T05:06:24.876Z",
-      "updated_at": "2026-12-13T05:06:24.876Z",
+      "first_seen_at": "2026-11-14T02:40:04.136Z",
+      "last_seen_at": "2026-12-15T10:38:33.389Z",
+      "updated_at": "2026-12-15T10:38:33.389Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 28990,
-          "recordedAt": "2026-11-12 16:47:31"
+          "price": 41799,
+          "recordedAt": "2026-10-29 19:28:06"
+        },
+        {
+          "price": 41499,
+          "recordedAt": "2026-11-15T19:16:27.843Z"
+        },
+        {
+          "price": 41484,
+          "recordedAt": "2026-11-23T11:10:51.556Z"
+        },
+        {
+          "price": 41499,
+          "recordedAt": "2026-11-24T22:56:21.915Z"
+        },
+        {
+          "price": 41484,
+          "recordedAt": "2026-12-01T03:38:34.313Z"
+        },
+        {
+          "price": 41399,
+          "recordedAt": "2026-12-02T11:38:03.800Z"
+        },
+        {
+          "price": 41384,
+          "recordedAt": "2026-12-08T02:49:48.867Z"
+        },
+        {
+          "price": 41399,
+          "recordedAt": "2026-12-10T03:58:15.726Z"
+        },
+        {
+          "price": 41184,
+          "recordedAt": "2026-12-13T05:06:24.555Z"
+        },
+        {
+          "price": 41199,
+          "recordedAt": "2026-12-15T10:38:33.389Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKPDDC6SY006768",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "XRT",
+      "body_style": "SUV",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "White",
+      "interior_color": "Black",
+      "price": 39299,
+      "previous_price": 39284,
+      "base_msrp": 55500,
+      "miles": 7958,
+      "condition": "used",
+      "dealer": "Ever Cars SF",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94103",
+      "vdp_url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de24e48ce38484ed4a90bbf91e29454b275115d9efbd814b110eb5fb86bf3b0a11803b2c8f9d0c75c0a65c45fbf6c764c75b74e8c813711ae98d88ec2e417552d5bde5f4389b1cc2c773ae6b28b499c8f0c7b6ad524e9eb26f1797633f545ec82dae17dfe46c2bf13d50b6d06975724cf63/?pl=98&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDC6SY006768&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKPDDC6SY006768-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-21T19:58:21.512Z",
+      "last_seen_at": "2026-12-15T10:38:33.389Z",
+      "updated_at": "2026-12-15T10:38:33.389Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 39499,
+          "recordedAt": "2026-11-20 08:00:00"
+        },
+        {
+          "price": 39484,
+          "recordedAt": "2026-11-23T11:10:51.561Z"
+        },
+        {
+          "price": 39499,
+          "recordedAt": "2026-11-24T22:56:21.913Z"
+        },
+        {
+          "price": 39484,
+          "recordedAt": "2026-12-01T03:38:34.314Z"
+        },
+        {
+          "price": 39499,
+          "recordedAt": "2026-12-02T11:38:03.800Z"
+        },
+        {
+          "price": 39399,
+          "recordedAt": "2026-12-04T21:24:02.458Z"
+        },
+        {
+          "price": 39384,
+          "recordedAt": "2026-12-08T02:49:48.868Z"
+        },
+        {
+          "price": 39399,
+          "recordedAt": "2026-12-10T03:58:15.724Z"
+        },
+        {
+          "price": 39284,
+          "recordedAt": "2026-12-13T05:06:24.556Z"
+        },
+        {
+          "price": 39299,
+          "recordedAt": "2026-12-15T10:38:33.389Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKRDDC3SY008570",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited",
+      "body_style": "SUV",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Black",
+      "interior_color": "Black",
+      "price": 40799,
+      "previous_price": 40784,
+      "base_msrp": 58200,
+      "miles": 24804,
+      "condition": "used",
+      "dealer": "Ever Cars SF",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94103",
+      "vdp_url": "#9095864296375554954",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC3SY008570&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKRDDC3SY008570-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-06T21:07:49.407Z",
+      "last_seen_at": "2026-12-15T10:38:33.389Z",
+      "updated_at": "2026-12-15T10:38:33.389Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 40973,
+          "recordedAt": "2026-12-05 00:00:00"
+        },
+        {
+          "price": 40958,
+          "recordedAt": "2026-12-08T02:49:48.867Z"
+        },
+        {
+          "price": 40973,
+          "recordedAt": "2026-12-10T03:58:15.726Z"
+        },
+        {
+          "price": 40899,
+          "recordedAt": "2026-12-11T06:26:57.303Z"
+        },
+        {
+          "price": 40784,
+          "recordedAt": "2026-12-13T05:06:24.554Z"
+        },
+        {
+          "price": 40799,
+          "recordedAt": "2026-12-15T10:38:33.389Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKM4DBXSY008166",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SE Standard Range",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Atlas White",
+      "interior_color": "Gray",
+      "price": 25117,
+      "previous_price": 27495,
+      "base_msrp": 42600,
+      "miles": 6469,
+      "condition": "used",
+      "dealer": "Stockton Hyundai",
+      "city": "Stockton",
+      "state": "CA",
+      "zip": "95212",
+      "vdp_url": "https://www.stocktonhyundai.com/viewdetails/cpo/7yakm4dbxsy008166/2025-hyundai-ioniq-5-sport-utility",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DBXSY008166&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKM4DBXSY008166-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T02:40:03.666Z",
+      "last_seen_at": "2026-12-15T10:38:33.388Z",
+      "updated_at": "2026-12-15T10:38:33.388Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 27495,
+          "recordedAt": "2026-10-29 16:54:06"
+        },
+        {
+          "price": 27617,
+          "recordedAt": "2026-11-23T11:10:50.746Z"
+        },
+        {
+          "price": 27495,
+          "recordedAt": "2026-11-24T22:56:21.269Z"
+        },
+        {
+          "price": 27617,
+          "recordedAt": "2026-12-01T03:38:33.435Z"
+        },
+        {
+          "price": 27495,
+          "recordedAt": "2026-12-04T21:24:01.690Z"
+        },
+        {
+          "price": 27617,
+          "recordedAt": "2026-12-08T02:49:47.590Z"
+        },
+        {
+          "price": 27495,
+          "recordedAt": "2026-12-10T03:58:15.022Z"
+        },
+        {
+          "price": 25117,
+          "recordedAt": "2026-12-11T06:26:56.383Z"
         }
       ]
     },
@@ -1110,15 +1364,15 @@
       "city": "Santa Clara",
       "state": "CA",
       "zip": "95051",
-      "vdp_url": "https://www.dgdg.com/inventory/used-2026-hyundai-ioniq-5-sel-rwd-4d-sport-utility-7yakn4da0ty046902/",
+      "vdp_url": "https://www.stevenscreekhyundai.com/inventory/certified-used-2026-hyundai-ioniq-5-sel-rwd-4d-sport-utility-7yakn4da0ty046902/",
       "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0TY046902&partner=FRD_2",
       "primary_image": "https://retail.photos.vin/7YAKN4DA0TY046902-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-18T21:08:59.982Z",
-      "last_seen_at": "2026-12-13T05:06:24.876Z",
-      "updated_at": "2026-12-13T05:06:24.876Z",
+      "last_seen_at": "2026-12-15T10:38:33.388Z",
+      "updated_at": "2026-12-15T10:38:33.388Z",
       "removed_at": null,
       "price_history": [
         {
@@ -1140,6 +1394,112 @@
       ]
     },
     {
+      "vin": "7YAKN4DA0TY043756",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Cyber Gray",
+      "interior_color": "Gray",
+      "price": 34116,
+      "previous_price": null,
+      "base_msrp": 39800,
+      "miles": 6133,
+      "condition": "used",
+      "dealer": "Manly Hyundai",
+      "city": "Santa Rosa",
+      "state": "CA",
+      "zip": "95407",
+      "vdp_url": "https://www.manlyhyundai.com/viewdetails/used/7yakn4da0ty043756/2026-hyundai-ioniq-5-sport-utility",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0TY043756&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA0TY043756-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-15T10:38:33.388Z",
+      "last_seen_at": "2026-12-15T10:38:33.388Z",
+      "updated_at": "2026-12-15T10:38:33.388Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 34116,
+          "recordedAt": "2026-12-02 19:31:42"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA8TY046887",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Digital Teal",
+      "interior_color": "Black",
+      "price": 37897,
+      "previous_price": 37945,
+      "base_msrp": 39800,
+      "miles": 1769,
+      "condition": "used",
+      "dealer": "Novato Chevrolet",
+      "city": "Novato",
+      "state": "CA",
+      "zip": "94945",
+      "vdp_url": "https://www.novatochevrolet.com/used-Novato-2026-Hyundai-IONIQ+5-SEL-7YAKN4DA8TY046887",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA8TY046887&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA8TY046887-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T02:40:03.666Z",
+      "last_seen_at": "2026-12-15T10:38:33.387Z",
+      "updated_at": "2026-12-15T10:38:33.387Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 37897,
+          "recordedAt": "2026-10-13 19:53:48"
+        },
+        {
+          "price": 37945,
+          "recordedAt": "2026-11-23T11:10:51.563Z"
+        },
+        {
+          "price": 37897,
+          "recordedAt": "2026-11-24T22:56:21.909Z"
+        },
+        {
+          "price": 37945,
+          "recordedAt": "2026-11-28T20:47:51.206Z"
+        },
+        {
+          "price": 37897,
+          "recordedAt": "2026-12-04T21:24:02.454Z"
+        },
+        {
+          "price": 37945,
+          "recordedAt": "2026-12-08T02:49:48.871Z"
+        },
+        {
+          "price": 37897,
+          "recordedAt": "2026-12-10T03:58:15.720Z"
+        },
+        {
+          "price": 37945,
+          "recordedAt": "2026-12-13T05:06:24.874Z"
+        },
+        {
+          "price": 37897,
+          "recordedAt": "2026-12-15T10:38:33.387Z"
+        }
+      ]
+    },
+    {
       "vin": "7YAKN4DA9TY057185",
       "year": 2026,
       "make": "Hyundai",
@@ -1148,13 +1508,13 @@
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Red",
+      "exterior_color": "Ultimate Red",
       "interior_color": "Black",
-      "price": 39764,
-      "previous_price": 39765,
+      "price": 39367,
+      "previous_price": 39764,
       "base_msrp": 39800,
       "miles": 1682,
-      "condition": "used",
+      "condition": "cpo",
       "dealer": "Fremont Hyundai",
       "city": "Fremont",
       "state": "CA",
@@ -1166,8 +1526,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:03.665Z",
-      "last_seen_at": "2026-12-13T05:06:24.875Z",
-      "updated_at": "2026-12-13T05:06:24.875Z",
+      "last_seen_at": "2026-12-15T10:38:31.761Z",
+      "updated_at": "2026-12-15T10:38:31.761Z",
       "removed_at": null,
       "price_history": [
         {
@@ -1217,6 +1577,10 @@
         {
           "price": 39764,
           "recordedAt": "2026-12-10T03:58:15.013Z"
+        },
+        {
+          "price": 39367,
+          "recordedAt": "2026-12-15T10:38:30.969Z"
         }
       ]
     },
@@ -1229,13 +1593,13 @@
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Gray",
+      "exterior_color": "Cyber Gray",
       "interior_color": "Black",
       "price": 38169,
       "previous_price": 38171,
       "base_msrp": 39800,
       "miles": 1972,
-      "condition": "used",
+      "condition": "cpo",
       "dealer": "Fremont Hyundai",
       "city": "Fremont",
       "state": "CA",
@@ -1247,8 +1611,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:03.665Z",
-      "last_seen_at": "2026-12-13T05:06:24.874Z",
-      "updated_at": "2026-12-13T05:06:24.874Z",
+      "last_seen_at": "2026-12-15T10:38:31.760Z",
+      "updated_at": "2026-12-15T10:38:31.760Z",
       "removed_at": null,
       "price_history": [
         {
@@ -1302,174 +1666,7 @@
       ]
     },
     {
-      "vin": "7YAKN4DA8TY046887",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Turquoise",
-      "interior_color": "Black",
-      "price": 37945,
-      "previous_price": 37897,
-      "base_msrp": 39800,
-      "miles": 1769,
-      "condition": "used",
-      "dealer": "Novato Chevrolet",
-      "city": "Novato",
-      "state": "CA",
-      "zip": "94945",
-      "vdp_url": "https://www.novatochevrolet.com/used-Novato-2026-Hyundai-IONIQ+5-SEL-7YAKN4DA8TY046887",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA8TY046887&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA8TY046887-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:03.666Z",
-      "last_seen_at": "2026-12-13T05:06:24.874Z",
-      "updated_at": "2026-12-13T05:06:24.874Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 37897,
-          "recordedAt": "2026-10-13 19:53:48"
-        },
-        {
-          "price": 37945,
-          "recordedAt": "2026-11-23T11:10:51.563Z"
-        },
-        {
-          "price": 37897,
-          "recordedAt": "2026-11-24T22:56:21.909Z"
-        },
-        {
-          "price": 37945,
-          "recordedAt": "2026-11-28T20:47:51.206Z"
-        },
-        {
-          "price": 37897,
-          "recordedAt": "2026-12-04T21:24:02.454Z"
-        },
-        {
-          "price": 37945,
-          "recordedAt": "2026-12-08T02:49:48.871Z"
-        },
-        {
-          "price": 37897,
-          "recordedAt": "2026-12-10T03:58:15.720Z"
-        },
-        {
-          "price": 37945,
-          "recordedAt": "2026-12-13T05:06:24.874Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKM4DA6TY060502",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SE",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Gray",
-      "interior_color": "Black",
-      "price": 33998,
-      "previous_price": null,
-      "base_msrp": 37500,
-      "miles": 226,
-      "condition": "used",
-      "dealer": "CarMax - Sacramento Roseville",
-      "city": "Roseville",
-      "state": "CA",
-      "zip": "95661",
-      "vdp_url": "https://www.carmax.com/car/29288762",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA6TY060502&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKM4DA6TY060502-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-26T22:09:59.950Z",
-      "last_seen_at": "2026-12-13T05:06:24.873Z",
-      "updated_at": "2026-12-13T05:06:24.873Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 33998,
-          "recordedAt": "2026-11-24 00:00:00"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKM4DBXSY008166",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SE Standard Range",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "White",
-      "interior_color": "Gray",
-      "price": 25117,
-      "previous_price": 27495,
-      "base_msrp": 42600,
-      "miles": 6469,
-      "condition": "used",
-      "dealer": "Stockton Hyundai",
-      "city": "Stockton",
-      "state": "CA",
-      "zip": "95212",
-      "vdp_url": "https://www.stocktonhyundai.com/viewdetails/cpo/7yakm4dbxsy008166/2025-hyundai-ioniq-5-sport-utility",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DBXSY008166&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKM4DBXSY008166-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:03.666Z",
-      "last_seen_at": "2026-12-13T05:06:24.872Z",
-      "updated_at": "2026-12-13T05:06:24.872Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 27495,
-          "recordedAt": "2026-10-29 16:54:06"
-        },
-        {
-          "price": 27617,
-          "recordedAt": "2026-11-23T11:10:50.746Z"
-        },
-        {
-          "price": 27495,
-          "recordedAt": "2026-11-24T22:56:21.269Z"
-        },
-        {
-          "price": 27617,
-          "recordedAt": "2026-12-01T03:38:33.435Z"
-        },
-        {
-          "price": 27495,
-          "recordedAt": "2026-12-04T21:24:01.690Z"
-        },
-        {
-          "price": 27617,
-          "recordedAt": "2026-12-08T02:49:47.590Z"
-        },
-        {
-          "price": 27495,
-          "recordedAt": "2026-12-10T03:58:15.022Z"
-        },
-        {
-          "price": 25117,
-          "recordedAt": "2026-12-11T06:26:56.383Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKRDDC5SY008215",
+      "vin": "7YAKRDDC2SY032794",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
@@ -1477,64 +1674,122 @@
       "body_style": "SUV",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Blue",
+      "exterior_color": "Ecotronic Gray Matte",
       "interior_color": "Black",
-      "price": 42584,
-      "previous_price": 42799,
+      "price": 43449,
+      "previous_price": null,
       "base_msrp": 58200,
-      "miles": 8960,
+      "miles": 13567,
       "condition": "used",
-      "dealer": "Ever Cars Co.",
-      "city": "San Francisco",
-      "state": "CA",
-      "zip": "94103",
-      "vdp_url": "#2114246627345302943",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC5SY008215&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKRDDC5SY008215-1.jpg",
+      "dealer": "Carson City Hyundai",
+      "city": "Carson City",
+      "state": "NV",
+      "zip": "89701",
+      "vdp_url": "https://www.carsoncityhyundai.com/auto/used-2025-hyundai-ioniq-5-limited/127620399/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC2SY032794&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKRDDC2SY032794-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:04.136Z",
-      "last_seen_at": "2026-12-13T05:06:24.557Z",
-      "updated_at": "2026-12-13T05:06:24.557Z",
+      "first_seen_at": "2026-12-13T05:06:24.551Z",
+      "last_seen_at": "2026-12-15T10:38:31.760Z",
+      "updated_at": "2026-12-15T10:38:31.760Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 42799,
-          "recordedAt": "2026-11-05 19:46:43"
-        },
-        {
-          "price": 42784,
-          "recordedAt": "2026-11-23T11:10:51.562Z"
-        },
-        {
-          "price": 42799,
-          "recordedAt": "2026-11-24T22:56:21.915Z"
-        },
-        {
-          "price": 42784,
-          "recordedAt": "2026-12-01T03:38:34.314Z"
-        },
-        {
-          "price": 42799,
-          "recordedAt": "2026-12-03T15:41:35.410Z"
-        },
-        {
-          "price": 42784,
-          "recordedAt": "2026-12-08T02:49:48.869Z"
-        },
-        {
-          "price": 42799,
-          "recordedAt": "2026-12-10T03:58:15.727Z"
-        },
-        {
-          "price": 42584,
-          "recordedAt": "2026-12-13T05:06:24.557Z"
+          "price": 43449,
+          "recordedAt": "2026-12-13 03:34:11"
         }
       ]
     },
     {
-      "vin": "7YAKPDDC6SY006768",
+      "vin": "7YAKRDDC8VY075797",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited",
+      "body_style": "SUV",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Ultimate Red",
+      "interior_color": "Gray",
+      "price": 499,
+      "previous_price": null,
+      "base_msrp": 49225,
+      "miles": 5,
+      "condition": "used",
+      "dealer": "Carson City Hyundai",
+      "city": "Carson City",
+      "state": "NV",
+      "zip": "89701",
+      "vdp_url": "https://www.carsoncityhyundai.com/auto/used-2027-hyundai-ioniq-5-limited/127620400/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC8VY075797&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKRDDC8VY075797-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-13T05:06:24.552Z",
+      "last_seen_at": "2026-12-15T10:38:31.760Z",
+      "updated_at": "2026-12-15T10:38:31.760Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 499,
+          "recordedAt": "2026-12-13 03:34:11"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKR4DAXSY025414",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Atlas White",
+      "interior_color": "Black",
+      "price": 35900,
+      "previous_price": 35200,
+      "base_msrp": 54300,
+      "miles": 24229,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1620841",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DAXSY025414&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DAXSY025414-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-21T19:58:21.507Z",
+      "last_seen_at": "2026-12-15T10:38:31.759Z",
+      "updated_at": "2026-12-15T10:38:31.759Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 34585,
+          "recordedAt": "2026-11-04 17:26:01"
+        },
+        {
+          "price": 34900,
+          "recordedAt": "2026-12-06T21:07:49.411Z"
+        },
+        {
+          "price": 35200,
+          "recordedAt": "2026-12-08T02:49:48.870Z"
+        },
+        {
+          "price": 35900,
+          "recordedAt": "2026-12-15T10:38:31.759Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKPDDCXSY013562",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
@@ -1542,137 +1797,122 @@
       "body_style": "SUV",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "White",
+      "exterior_color": "Ultimate Red",
       "interior_color": "Black",
-      "price": 39284,
-      "previous_price": 39399,
+      "price": 38449,
+      "previous_price": 38349,
       "base_msrp": 55500,
-      "miles": 7777,
+      "miles": 19691,
       "condition": "used",
-      "dealer": "Ever Cars Co.",
-      "city": "San Francisco",
-      "state": "CA",
-      "zip": "94103",
-      "vdp_url": "http://details.vast.com/details/cars/ob-48ae10cec45c5264c0c05239af7ac2c3eda678223f9171ac63be6a3107cd3db63b027b96ef83ac88fd6ccb42933d4f3c6bf26f82a637df6dbf6160746a741de24e48ce38484ed4a90bbf91e29454b275115d9efbd814b110eb5fb86bf3b0a11803b2c8f9d0c75c0a65c45fbf6c764c75b74e8c813711ae98d88ec2e417552d5bde5f4389b1cc2c773ae6b28b499c8f0c7b6ad524e9eb26f1797633f545ec82dae17dfe46c2bf13d50b6d06975724cf63/?pl=98&context=1e0d811633d20dd94c351375e543927eda3d8b1a",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDC6SY006768&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKPDDC6SY006768-1.jpg",
+      "dealer": "Carson City Hyundai",
+      "city": "Carson City",
+      "state": "NV",
+      "zip": "89701",
+      "vdp_url": "https://www.carsoncityhyundai.com/auto/used-2025-hyundai-ioniq-5-xrt/126957139/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDCXSY013562&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKPDDCXSY013562-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-21T19:58:21.512Z",
-      "last_seen_at": "2026-12-13T05:06:24.556Z",
-      "updated_at": "2026-12-13T05:06:24.556Z",
+      "first_seen_at": "2026-11-21T19:58:21.764Z",
+      "last_seen_at": "2026-12-15T10:38:31.760Z",
+      "updated_at": "2026-12-15T10:38:31.759Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 39499,
-          "recordedAt": "2026-11-20 08:00:00"
+          "price": 38349,
+          "recordedAt": "2026-10-21 13:17:59"
         },
         {
-          "price": 39484,
-          "recordedAt": "2026-11-23T11:10:51.561Z"
+          "price": 38449,
+          "recordedAt": "2026-12-04T21:24:02.813Z"
         },
         {
-          "price": 39499,
-          "recordedAt": "2026-11-24T22:56:21.913Z"
+          "price": 38349,
+          "recordedAt": "2026-12-08T02:49:48.869Z"
         },
         {
-          "price": 39484,
-          "recordedAt": "2026-12-01T03:38:34.314Z"
-        },
-        {
-          "price": 39499,
-          "recordedAt": "2026-12-02T11:38:03.800Z"
-        },
-        {
-          "price": 39399,
-          "recordedAt": "2026-12-04T21:24:02.458Z"
-        },
-        {
-          "price": 39384,
-          "recordedAt": "2026-12-08T02:49:48.868Z"
-        },
-        {
-          "price": 39399,
-          "recordedAt": "2026-12-10T03:58:15.724Z"
-        },
-        {
-          "price": 39284,
-          "recordedAt": "2026-12-13T05:06:24.556Z"
+          "price": 38449,
+          "recordedAt": "2026-12-10T03:58:15.719Z"
         }
       ]
     },
     {
-      "vin": "7YAKRDDC2SY011394",
-      "year": 2025,
+      "vin": "7YAKNDDC1VY077063",
+      "year": 2027,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "Limited",
+      "trim": "SEL",
       "body_style": "SUV",
       "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "White",
-      "interior_color": "Green",
-      "price": 41184,
-      "previous_price": 41399,
-      "base_msrp": 58200,
-      "miles": 12705,
+      "exterior_color": "Digital Teal",
+      "interior_color": "Black",
+      "price": 44449,
+      "previous_price": null,
+      "base_msrp": 43800,
+      "miles": 6,
       "condition": "used",
-      "dealer": "Ever Cars Co.",
-      "city": "San Francisco",
-      "state": "CA",
-      "zip": "94103",
-      "vdp_url": "https://www.autolist.com/hyundai-ioniq+5#vin=7YAKRDDC2SY011394",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC2SY011394&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKRDDC2SY011394-1.jpg",
+      "dealer": "Carson City Hyundai",
+      "city": "Carson City",
+      "state": "NV",
+      "zip": "89701",
+      "vdp_url": "https://www.carsoncityhyundai.com/auto/used-2027-hyundai-ioniq-5-sel/127620398/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKNDDC1VY077063&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKNDDC1VY077063-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:04.136Z",
-      "last_seen_at": "2026-12-13T05:06:24.555Z",
-      "updated_at": "2026-12-13T05:06:24.555Z",
+      "first_seen_at": "2026-12-15T10:38:31.759Z",
+      "last_seen_at": "2026-12-15T10:38:31.759Z",
+      "updated_at": "2026-12-15T10:38:31.759Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 41799,
-          "recordedAt": "2026-10-29 19:28:06"
-        },
-        {
-          "price": 41499,
-          "recordedAt": "2026-11-15T19:16:27.843Z"
-        },
-        {
-          "price": 41484,
-          "recordedAt": "2026-11-23T11:10:51.556Z"
-        },
-        {
-          "price": 41499,
-          "recordedAt": "2026-11-24T22:56:21.915Z"
-        },
-        {
-          "price": 41484,
-          "recordedAt": "2026-12-01T03:38:34.313Z"
-        },
-        {
-          "price": 41399,
-          "recordedAt": "2026-12-02T11:38:03.800Z"
-        },
-        {
-          "price": 41384,
-          "recordedAt": "2026-12-08T02:49:48.867Z"
-        },
-        {
-          "price": 41399,
-          "recordedAt": "2026-12-10T03:58:15.726Z"
-        },
-        {
-          "price": 41184,
-          "recordedAt": "2026-12-13T05:06:24.555Z"
+          "price": 44449,
+          "recordedAt": "2026-12-11 08:00:00"
         }
       ]
     },
     {
-      "vin": "7YAKR4DA7SY015228",
+      "vin": "7YAKN4DA9SY001309",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Atlas White",
+      "interior_color": "Black",
+      "price": 31900,
+      "previous_price": null,
+      "base_msrp": 49600,
+      "miles": 18021,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1628671",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA9SY001309&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA9SY001309-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-10T03:58:15.722Z",
+      "last_seen_at": "2026-12-15T10:38:31.758Z",
+      "updated_at": "2026-12-15T10:38:31.758Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 31900,
+          "recordedAt": "2026-12-05 19:26:15"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKR4DA6SY013325",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
@@ -1680,88 +1920,199 @@
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Turquoise",
+      "exterior_color": "Atlas White",
       "interior_color": "Black",
-      "price": 38800,
-      "previous_price": 38900,
+      "price": 38900,
+      "previous_price": 39200,
       "base_msrp": 54300,
-      "miles": 14118,
+      "miles": 12169,
       "condition": "used",
       "dealer": "Century Auto",
       "city": "Daly City",
       "state": "CA",
       "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1626735",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA7SY015228&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DA7SY015228-1.jpg",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1630164",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA6SY013325&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DA6SY013325-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-04T21:24:02.461Z",
-      "last_seen_at": "2026-12-13T05:06:24.555Z",
-      "updated_at": "2026-12-13T05:06:24.555Z",
+      "first_seen_at": "2026-12-11T06:26:57.013Z",
+      "last_seen_at": "2026-12-15T10:38:31.758Z",
+      "updated_at": "2026-12-15T10:38:31.758Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 38900,
-          "recordedAt": "2026-12-02 19:28:55"
+          "price": 39200,
+          "recordedAt": "2026-12-11 02:02:45"
         },
         {
-          "price": 38800,
-          "recordedAt": "2026-12-13T05:06:24.555Z"
+          "price": 38900,
+          "recordedAt": "2026-12-13T05:06:24.549Z"
         }
       ]
     },
     {
-      "vin": "7YAKRDDC3SY008570",
+      "vin": "7YAKR4DA3SY039980",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
       "trim": "Limited",
       "body_style": "SUV",
-      "drivetrain": "AWD",
+      "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Black",
-      "interior_color": "Black",
-      "price": 40784,
-      "previous_price": 40899,
-      "base_msrp": 58200,
-      "miles": 24804,
+      "exterior_color": "Cyber Gray",
+      "interior_color": "Dark Green",
+      "price": 39300,
+      "previous_price": null,
+      "base_msrp": 54300,
+      "miles": 11245,
       "condition": "used",
-      "dealer": "Ever Cars Co.",
-      "city": "San Francisco",
+      "dealer": "Century Auto",
+      "city": "Daly City",
       "state": "CA",
-      "zip": "94103",
-      "vdp_url": "#9095864296375554954",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC3SY008570&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKRDDC3SY008570-1.jpg",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1630786",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA3SY039980&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DA3SY039980-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-06T21:07:49.407Z",
-      "last_seen_at": "2026-12-13T05:06:24.554Z",
-      "updated_at": "2026-12-13T05:06:24.554Z",
+      "first_seen_at": "2026-12-13T05:06:24.545Z",
+      "last_seen_at": "2026-12-15T10:38:31.758Z",
+      "updated_at": "2026-12-15T10:38:31.758Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 40973,
-          "recordedAt": "2026-12-05 00:00:00"
+          "price": 39300,
+          "recordedAt": "2026-12-08 19:16:25"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA3TY048210",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Atlas White",
+      "interior_color": "Black",
+      "price": 34900,
+      "previous_price": 35500,
+      "base_msrp": 39800,
+      "miles": 8105,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1612524",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA3TY048210&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA3TY048210-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T02:40:04.134Z",
+      "last_seen_at": "2026-12-15T10:38:31.757Z",
+      "updated_at": "2026-12-15T10:38:31.757Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 36685,
+          "recordedAt": "2026-11-04 04:52:48"
         },
         {
-          "price": 40958,
-          "recordedAt": "2026-12-08T02:49:48.867Z"
+          "price": 35985,
+          "recordedAt": "2026-11-15T19:16:27.839Z"
         },
         {
-          "price": 40973,
-          "recordedAt": "2026-12-10T03:58:15.726Z"
+          "price": 34985,
+          "recordedAt": "2026-11-21T19:58:21.508Z"
         },
         {
-          "price": 40899,
-          "recordedAt": "2026-12-11T06:26:57.303Z"
+          "price": 35500,
+          "recordedAt": "2026-11-28T20:47:50.715Z"
         },
         {
-          "price": 40784,
-          "recordedAt": "2026-12-13T05:06:24.554Z"
+          "price": 34900,
+          "recordedAt": "2026-12-10T03:58:15.723Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA4SY021063",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Atlas White Matte",
+      "interior_color": "Black",
+      "price": 31900,
+      "previous_price": null,
+      "base_msrp": 49600,
+      "miles": 19600,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1628672",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA4SY021063&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA4SY021063-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-10T03:58:15.721Z",
+      "last_seen_at": "2026-12-15T10:38:31.757Z",
+      "updated_at": "2026-12-15T10:38:31.757Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 31900,
+          "recordedAt": "2026-11-25 19:26:15"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA2SY015312",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Digital Teal",
+      "interior_color": "Black",
+      "price": 32900,
+      "previous_price": null,
+      "base_msrp": 49600,
+      "miles": 12628,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1631265",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA2SY015312&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA2SY015312-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-15T10:38:31.757Z",
+      "last_seen_at": "2026-12-15T10:38:31.757Z",
+      "updated_at": "2026-12-15T10:38:31.757Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 32900,
+          "recordedAt": "2026-12-08 19:31:38"
         }
       ]
     },
@@ -1792,8 +2143,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:03.665Z",
-      "last_seen_at": "2026-12-13T05:06:24.553Z",
-      "updated_at": "2026-12-13T05:06:24.553Z",
+      "last_seen_at": "2026-12-15T10:38:31.756Z",
+      "updated_at": "2026-12-15T10:38:31.756Z",
       "removed_at": null,
       "price_history": [
         {
@@ -1807,6 +2158,80 @@
         {
           "price": 38341,
           "recordedAt": "2026-12-10T03:58:15.718Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKM4DA2SY014891",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SE",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Cyber Gray",
+      "interior_color": "Gray",
+      "price": 28800,
+      "previous_price": null,
+      "base_msrp": 46650,
+      "miles": 12956,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1628329",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA2SY014891&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKM4DA2SY014891-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-10T03:58:15.721Z",
+      "last_seen_at": "2026-12-15T10:38:31.756Z",
+      "updated_at": "2026-12-15T10:38:31.756Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 28800,
+          "recordedAt": "2026-12-01 19:24:20"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKM4DBXSY039451",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SE Standard Range",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Lucid Blue",
+      "interior_color": "Black",
+      "price": 28800,
+      "previous_price": null,
+      "base_msrp": 42600,
+      "miles": 5622,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1630608",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DBXSY039451&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKM4DBXSY039451-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-13T05:06:24.545Z",
+      "last_seen_at": "2026-12-15T10:38:31.756Z",
+      "updated_at": "2026-12-15T10:38:31.756Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 28800,
+          "recordedAt": "2026-12-09 19:16:31"
         }
       ]
     },
@@ -1837,8 +2262,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:03.666Z",
-      "last_seen_at": "2026-12-13T05:06:24.553Z",
-      "updated_at": "2026-12-13T05:06:24.553Z",
+      "last_seen_at": "2026-12-15T10:38:31.755Z",
+      "updated_at": "2026-12-15T10:38:31.755Z",
       "removed_at": null,
       "price_history": [
         {
@@ -1884,145 +2309,6 @@
       ]
     },
     {
-      "vin": "7YAKN4DA0TY044115",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White",
-      "interior_color": "Black",
-      "price": 33922,
-      "previous_price": 33973,
-      "base_msrp": 39800,
-      "miles": 7891,
-      "condition": "used",
-      "dealer": "Lithia Hyundai of Fresno",
-      "city": "Fresno",
-      "state": "CA",
-      "zip": "93710",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Hyundai/2026-Hyundai-IONIQ-5-175dca55ac18397944d540f2e47d8c34.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0TY044115&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA0TY044115-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-28T20:47:49.996Z",
-      "last_seen_at": "2026-12-13T05:06:24.552Z",
-      "updated_at": "2026-12-13T05:06:24.552Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 33999,
-          "recordedAt": "2026-11-27 00:00:00"
-        },
-        {
-          "price": 34180,
-          "recordedAt": "2026-11-29T21:11:18.134Z"
-        },
-        {
-          "price": 33999,
-          "recordedAt": "2026-12-02T11:38:02.546Z"
-        },
-        {
-          "price": 34180,
-          "recordedAt": "2026-12-04T21:24:01.360Z"
-        },
-        {
-          "price": 33973,
-          "recordedAt": "2026-12-06T21:07:48.382Z"
-        },
-        {
-          "price": 33792,
-          "recordedAt": "2026-12-08T02:49:47.350Z"
-        },
-        {
-          "price": 33973,
-          "recordedAt": "2026-12-10T03:58:14.542Z"
-        },
-        {
-          "price": 33922,
-          "recordedAt": "2026-12-13T05:06:23.052Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKRDDC8VY075797",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "Limited",
-      "body_style": "SUV",
-      "drivetrain": "",
-      "fuel": "Electric",
-      "exterior_color": "Ultimate Red",
-      "interior_color": "Gray",
-      "price": 499,
-      "previous_price": null,
-      "base_msrp": 49225,
-      "miles": 5,
-      "condition": "used",
-      "dealer": "Carson City Hyundai",
-      "city": "Carson City",
-      "state": "NV",
-      "zip": "89701",
-      "vdp_url": "https://www.carsoncityhyundai.com/auto/used-2027-hyundai-ioniq-5-limited/127620400/",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC8VY075797&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKRDDC8VY075797-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-13T05:06:24.552Z",
-      "last_seen_at": "2026-12-13T05:06:24.552Z",
-      "updated_at": "2026-12-13T05:06:24.552Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 499,
-          "recordedAt": "2026-12-13 03:34:11"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKRDDC2SY032794",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "Limited",
-      "body_style": "SUV",
-      "drivetrain": "",
-      "fuel": "Electric",
-      "exterior_color": "Ecotronic Gray Matte",
-      "interior_color": "Black",
-      "price": 43449,
-      "previous_price": null,
-      "base_msrp": 58200,
-      "miles": 13567,
-      "condition": "used",
-      "dealer": "Carson City Hyundai",
-      "city": "Carson City",
-      "state": "NV",
-      "zip": "89701",
-      "vdp_url": "https://www.carsoncityhyundai.com/auto/used-2025-hyundai-ioniq-5-limited/127620399/",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKRDDC2SY032794&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKRDDC2SY032794-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-13T05:06:24.551Z",
-      "last_seen_at": "2026-12-13T05:06:24.551Z",
-      "updated_at": "2026-12-13T05:06:24.551Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 43449,
-          "recordedAt": "2026-12-13 03:34:11"
-        }
-      ]
-    },
-    {
       "vin": "7YAKR4DA8SY001242",
       "year": 2025,
       "make": "Hyundai",
@@ -2042,15 +2328,15 @@
       "city": "Folsom",
       "state": "CA",
       "zip": "95630",
-      "vdp_url": "https://www.folsomautomall.com/vehicle-details/used-2025-hyundai-ioniq-5-limited-folsom-ca-id-64362307",
+      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Hyundai/2025-Hyundai-IONIQ-5-f04194efac182cbaa017e7e0cdfdf057.htm",
       "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA8SY001242&partner=FRD_2",
       "primary_image": "https://retail.photos.vin/7YAKR4DA8SY001242-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:03.666Z",
-      "last_seen_at": "2026-12-13T05:06:24.550Z",
-      "updated_at": "2026-12-13T05:06:24.550Z",
+      "last_seen_at": "2026-12-15T10:38:31.755Z",
+      "updated_at": "2026-12-15T10:38:31.755Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2116,216 +2402,7 @@
       ]
     },
     {
-      "vin": "7YAKPDDCXSY013562",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "XRT",
-      "body_style": "SUV",
-      "drivetrain": "AWD",
-      "fuel": "Electric",
-      "exterior_color": "Ultimate Red",
-      "interior_color": "Black",
-      "price": 38449,
-      "previous_price": 38349,
-      "base_msrp": 55500,
-      "miles": 19691,
-      "condition": "used",
-      "dealer": "Carson City Hyundai",
-      "city": "Carson City",
-      "state": "NV",
-      "zip": "89701",
-      "vdp_url": "https://www.carsoncityhyundai.com/auto/used-2025-hyundai-ioniq-5-xrt/126957139/",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDCXSY013562&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKPDDCXSY013562-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-21T19:58:21.764Z",
-      "last_seen_at": "2026-12-13T05:06:24.550Z",
-      "updated_at": "2026-12-13T05:06:24.550Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 38349,
-          "recordedAt": "2026-10-21 13:17:59"
-        },
-        {
-          "price": 38449,
-          "recordedAt": "2026-12-04T21:24:02.813Z"
-        },
-        {
-          "price": 38349,
-          "recordedAt": "2026-12-08T02:49:48.869Z"
-        },
-        {
-          "price": 38449,
-          "recordedAt": "2026-12-10T03:58:15.719Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKR4DAXSY025414",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "Limited",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White",
-      "interior_color": "Black",
-      "price": 35200,
-      "previous_price": 34900,
-      "base_msrp": 54300,
-      "miles": 24229,
-      "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
-      "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1620841",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DAXSY025414&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DAXSY025414-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-21T19:58:21.507Z",
-      "last_seen_at": "2026-12-13T05:06:24.549Z",
-      "updated_at": "2026-12-13T05:06:24.549Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 34585,
-          "recordedAt": "2026-11-04 17:26:01"
-        },
-        {
-          "price": 34900,
-          "recordedAt": "2026-12-06T21:07:49.411Z"
-        },
-        {
-          "price": 35200,
-          "recordedAt": "2026-12-08T02:49:48.870Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKR4DA6SY013325",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "Limited",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White",
-      "interior_color": "Black",
-      "price": 38900,
-      "previous_price": 39200,
-      "base_msrp": 54300,
-      "miles": 12169,
-      "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
-      "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1630164",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA6SY013325&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DA6SY013325-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-11T06:26:57.013Z",
-      "last_seen_at": "2026-12-13T05:06:24.549Z",
-      "updated_at": "2026-12-13T05:06:24.549Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 39200,
-          "recordedAt": "2026-12-11 02:02:45"
-        },
-        {
-          "price": 38900,
-          "recordedAt": "2026-12-13T05:06:24.549Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA9SY001309",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White",
-      "interior_color": "Black",
-      "price": 31900,
-      "previous_price": null,
-      "base_msrp": 49600,
-      "miles": 18021,
-      "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
-      "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1628671",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA9SY001309&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA9SY001309-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-10T03:58:15.722Z",
-      "last_seen_at": "2026-12-13T05:06:24.548Z",
-      "updated_at": "2026-12-13T05:06:24.548Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 31900,
-          "recordedAt": "2026-12-05 19:26:15"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA4SY021063",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White Matte",
-      "interior_color": "Black",
-      "price": 31900,
-      "previous_price": null,
-      "base_msrp": 49600,
-      "miles": 19600,
-      "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
-      "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1628672",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA4SY021063&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA4SY021063-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-10T03:58:15.721Z",
-      "last_seen_at": "2026-12-13T05:06:24.547Z",
-      "updated_at": "2026-12-13T05:06:24.547Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 31900,
-          "recordedAt": "2026-11-25 19:26:15"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA3TY048210",
+      "vin": "7YAKN4DA0TY044115",
       "year": 2026,
       "make": "Hyundai",
       "model": "Ioniq 5",
@@ -2335,156 +2412,131 @@
       "fuel": "Electric",
       "exterior_color": "Atlas White",
       "interior_color": "Black",
-      "price": 34900,
-      "previous_price": 35500,
+      "price": 33922,
+      "previous_price": 33973,
       "base_msrp": 39800,
-      "miles": 8105,
+      "miles": 7891,
       "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
+      "dealer": "Lithia Hyundai of Fresno",
+      "city": "Fresno",
       "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1612524",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA3TY048210&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA3TY048210-1.jpg",
+      "zip": "93710",
+      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Hyundai/2026-Hyundai-IONIQ-5-175dca55ac18397944d540f2e47d8c34.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0TY044115&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA0TY044115-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:04.134Z",
-      "last_seen_at": "2026-12-13T05:06:24.546Z",
-      "updated_at": "2026-12-13T05:06:24.546Z",
+      "first_seen_at": "2026-11-28T20:47:49.996Z",
+      "last_seen_at": "2026-12-15T10:38:31.755Z",
+      "updated_at": "2026-12-15T10:38:31.755Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 36685,
-          "recordedAt": "2026-11-04 04:52:48"
+          "price": 33999,
+          "recordedAt": "2026-11-27 00:00:00"
         },
         {
-          "price": 35985,
-          "recordedAt": "2026-11-15T19:16:27.839Z"
+          "price": 34180,
+          "recordedAt": "2026-11-29T21:11:18.134Z"
         },
         {
-          "price": 34985,
-          "recordedAt": "2026-11-21T19:58:21.508Z"
+          "price": 33999,
+          "recordedAt": "2026-12-02T11:38:02.546Z"
         },
         {
-          "price": 35500,
-          "recordedAt": "2026-11-28T20:47:50.715Z"
+          "price": 34180,
+          "recordedAt": "2026-12-04T21:24:01.360Z"
         },
         {
-          "price": 34900,
-          "recordedAt": "2026-12-10T03:58:15.723Z"
+          "price": 33973,
+          "recordedAt": "2026-12-06T21:07:48.382Z"
+        },
+        {
+          "price": 33792,
+          "recordedAt": "2026-12-08T02:49:47.350Z"
+        },
+        {
+          "price": 33973,
+          "recordedAt": "2026-12-10T03:58:14.542Z"
+        },
+        {
+          "price": 33922,
+          "recordedAt": "2026-12-13T05:06:23.052Z"
         }
       ]
     },
     {
-      "vin": "7YAKM4DBXSY039451",
+      "vin": "7YAKN4DA0SY029886",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "SE Standard Range",
+      "trim": "SEL",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Lucid Blue",
-      "interior_color": "Black",
-      "price": 28800,
+      "exterior_color": "Cloud",
+      "interior_color": "Charcoal",
+      "price": 35999,
       "previous_price": null,
-      "base_msrp": 42600,
-      "miles": 5622,
+      "base_msrp": 49600,
+      "miles": 7021,
       "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
+      "dealer": "Bob's Fine Cars",
+      "city": "Eureka",
       "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1630608",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DBXSY039451&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKM4DBXSY039451-1.jpg",
+      "zip": "95501",
+      "vdp_url": "https://www.bobsfinecars.com/inventory/HYUNDAI/IONIQ%205/6171/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0SY029886&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA0SY029886-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-13T05:06:24.545Z",
-      "last_seen_at": "2026-12-13T05:06:24.545Z",
-      "updated_at": "2026-12-13T05:06:24.545Z",
+      "first_seen_at": "2026-11-15T19:16:28.113Z",
+      "last_seen_at": "2026-12-15T10:38:31.754Z",
+      "updated_at": "2026-12-15T10:38:31.754Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 28800,
-          "recordedAt": "2026-12-09 19:16:31"
+          "price": 35999,
+          "recordedAt": "2026-11-15 05:45:52"
         }
       ]
     },
     {
-      "vin": "7YAKR4DA3SY039980",
+      "vin": "7YAKN4DA1SY024521",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "Limited",
+      "trim": "SEL",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Cyber Gray",
-      "interior_color": "Dark Green",
-      "price": 39300,
+      "exterior_color": "Abyss Black",
+      "interior_color": "Gray leatherette",
+      "price": 36998,
       "previous_price": null,
-      "base_msrp": 54300,
-      "miles": 11245,
+      "base_msrp": 49600,
+      "miles": 6272,
       "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
+      "dealer": "CarMax Torrance",
+      "city": "Torrance",
       "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1630786",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA3SY039980&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DA3SY039980-1.jpg",
+      "zip": "90504",
+      "vdp_url": "https://www.carmax.com/car/29289036",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA1SY024521&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA1SY024521-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-13T05:06:24.545Z",
-      "last_seen_at": "2026-12-13T05:06:24.545Z",
-      "updated_at": "2026-12-13T05:06:24.545Z",
+      "first_seen_at": "2026-12-04T21:24:01.697Z",
+      "last_seen_at": "2026-12-15T10:38:31.223Z",
+      "updated_at": "2026-12-15T10:38:31.223Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 39300,
-          "recordedAt": "2026-12-08 19:16:25"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKM4DA2SY014891",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SE",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Cyber Gray",
-      "interior_color": "Gray",
-      "price": 28800,
-      "previous_price": null,
-      "base_msrp": 46650,
-      "miles": 12956,
-      "condition": "used",
-      "dealer": "Century Auto",
-      "city": "Daly City",
-      "state": "CA",
-      "zip": "94014",
-      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1628329",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA2SY014891&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKM4DA2SY014891-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-10T03:58:15.721Z",
-      "last_seen_at": "2026-12-13T05:06:24.544Z",
-      "updated_at": "2026-12-13T05:06:24.544Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 28800,
-          "recordedAt": "2026-12-01 19:24:20"
+          "price": 36998,
+          "recordedAt": "2026-12-03 20:02:06"
         }
       ]
     },
@@ -2515,8 +2567,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-29T21:11:17.896Z",
-      "last_seen_at": "2026-12-13T05:06:23.978Z",
-      "updated_at": "2026-12-13T05:06:23.978Z",
+      "last_seen_at": "2026-12-15T10:38:30.975Z",
+      "updated_at": "2026-12-15T10:38:30.975Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2530,39 +2582,39 @@
       ]
     },
     {
-      "vin": "7YAKPDDC7SY029587",
+      "vin": "7YAKN4DAXSY028941",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "XRT",
+      "trim": "SEL",
       "body_style": "SUV",
-      "drivetrain": "AWD",
+      "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Unspecified",
-      "interior_color": "Unspecified",
-      "price": 29619,
+      "exterior_color": "Atlas White Matte",
+      "interior_color": "Black leatherette",
+      "price": 37998,
       "previous_price": null,
-      "base_msrp": 55500,
-      "miles": 15113,
+      "base_msrp": 49600,
+      "miles": 5769,
       "condition": "used",
-      "dealer": "Premium Autos",
-      "city": "Norco",
+      "dealer": "CarMax San Gabriel Valley/Duarte",
+      "city": "Duarte",
       "state": "CA",
-      "zip": "92860",
-      "vdp_url": "https://www.premiumautosinc.com/inventory/used-2025-hyundai-ioniq-5-xrt-7yakpddc7sy029587-in-norco-el-monte-ca",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDC7SY029587&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKPDDC7SY029587-1.jpg",
+      "zip": "91010",
+      "vdp_url": "https://www.carmax.com/car/29348066",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXSY028941&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DAXSY028941-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T03:20:06.278Z",
-      "last_seen_at": "2026-12-13T05:06:23.447Z",
-      "updated_at": "2026-12-13T05:06:23.447Z",
+      "first_seen_at": "2026-12-13T05:06:23.440Z",
+      "last_seen_at": "2026-12-15T10:38:30.975Z",
+      "updated_at": "2026-12-15T10:38:30.975Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 29619,
-          "recordedAt": "2026-08-19 04:29:26"
+          "price": 37998,
+          "recordedAt": "2026-12-09 00:00:00"
         }
       ]
     },
@@ -2593,13 +2645,177 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-13T05:06:23.447Z",
-      "last_seen_at": "2026-12-13T05:06:23.447Z",
-      "updated_at": "2026-12-13T05:06:23.447Z",
+      "last_seen_at": "2026-12-15T10:38:30.975Z",
+      "updated_at": "2026-12-15T10:38:30.975Z",
       "removed_at": null,
       "price_history": [
         {
           "price": 35998,
           "recordedAt": "2026-12-11 00:00:00"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKPDDC7SY029587",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "XRT",
+      "body_style": "SUV",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Unspecified",
+      "interior_color": "Unspecified",
+      "price": 29619,
+      "previous_price": null,
+      "base_msrp": 55500,
+      "miles": 15113,
+      "condition": "used",
+      "dealer": "Premium Autos",
+      "city": "Norco",
+      "state": "CA",
+      "zip": "92860",
+      "vdp_url": "https://www.premiumautosinc.com/inventory/used-2025-hyundai-ioniq-5-xrt-7yakpddc7sy029587-in-norco-el-monte-ca",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDC7SY029587&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKPDDC7SY029587-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T03:20:06.278Z",
+      "last_seen_at": "2026-12-15T10:38:30.974Z",
+      "updated_at": "2026-12-15T10:38:30.974Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 29619,
+          "recordedAt": "2026-08-19 04:29:26"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA0TY051307",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Lucid Blue",
+      "interior_color": "Gray leatherette",
+      "price": 37998,
+      "previous_price": 38998,
+      "base_msrp": 39800,
+      "miles": 1149,
+      "condition": "used",
+      "dealer": "CarMax LAX",
+      "city": "Inglewood",
+      "state": "CA",
+      "zip": "90301",
+      "vdp_url": "https://www.carmax.com/car/29288390",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0TY051307&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA0TY051307-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T03:20:06.278Z",
+      "last_seen_at": "2026-12-15T10:38:30.974Z",
+      "updated_at": "2026-12-15T10:38:30.974Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 38998,
+          "recordedAt": "2026-11-04 16:48:03"
+        },
+        {
+          "price": 37998,
+          "recordedAt": "2026-11-18T21:08:59.987Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA6TY041591",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "White",
+      "interior_color": "Black leatherette",
+      "price": 39998,
+      "previous_price": null,
+      "base_msrp": 39800,
+      "miles": 468,
+      "condition": "used",
+      "dealer": "CarMax Murrieta",
+      "city": "Murrieta",
+      "state": "CA",
+      "zip": "92563",
+      "vdp_url": "https://www.carmax.com/car/29289380",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA6TY041591&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA6TY041591-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-15T10:38:30.974Z",
+      "last_seen_at": "2026-12-15T10:38:30.974Z",
+      "updated_at": "2026-12-15T10:38:30.974Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 39998,
+          "recordedAt": "2026-12-11 09:02:34"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKPDDC9SY029896",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "XRT",
+      "body_style": "SUV",
+      "drivetrain": "AWD",
+      "fuel": "Electric",
+      "exterior_color": "Gray",
+      "interior_color": "Black",
+      "price": 38999,
+      "previous_price": 39214,
+      "base_msrp": 55500,
+      "miles": 8485,
+      "condition": "used",
+      "dealer": "Ever Cars CM",
+      "city": "Costa Mesa",
+      "state": "CA",
+      "zip": "92626",
+      "vdp_url": "https://www.autolist.com/hyundai-ioniq+5#vin=7YAKPDDC9SY029896",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDC9SY029896&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKPDDC9SY029896-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T03:20:06.273Z",
+      "last_seen_at": "2026-12-15T10:38:30.973Z",
+      "updated_at": "2026-12-15T10:38:30.973Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 39599,
+          "recordedAt": "2026-10-29 19:25:48"
+        },
+        {
+          "price": 39299,
+          "recordedAt": "2026-12-02T11:38:02.550Z"
+        },
+        {
+          "price": 39214,
+          "recordedAt": "2026-12-10T03:58:15.018Z"
+        },
+        {
+          "price": 38999,
+          "recordedAt": "2026-12-13T05:06:23.445Z"
         }
       ]
     },
@@ -2630,8 +2846,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-21T19:58:20.898Z",
-      "last_seen_at": "2026-12-13T05:06:23.446Z",
-      "updated_at": "2026-12-13T05:06:23.446Z",
+      "last_seen_at": "2026-12-15T10:38:30.973Z",
+      "updated_at": "2026-12-15T10:38:30.973Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2675,8 +2891,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-04T21:24:01.365Z",
-      "last_seen_at": "2026-12-13T05:06:23.446Z",
-      "updated_at": "2026-12-13T05:06:23.446Z",
+      "last_seen_at": "2026-12-15T10:38:30.973Z",
+      "updated_at": "2026-12-15T10:38:30.973Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2694,51 +2910,51 @@
       ]
     },
     {
-      "vin": "7YAKPDDC9SY029896",
-      "year": 2025,
+      "vin": "7YAKN4DA4TY044957",
+      "year": 2026,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "XRT",
+      "trim": "SEL",
       "body_style": "SUV",
-      "drivetrain": "AWD",
+      "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Gray",
+      "exterior_color": "Turquoise",
       "interior_color": "Black",
-      "price": 38999,
-      "previous_price": 39214,
-      "base_msrp": 55500,
-      "miles": 8485,
+      "price": 35120,
+      "previous_price": 35178,
+      "base_msrp": 39800,
+      "miles": 8351,
       "condition": "used",
-      "dealer": "Ever Cars CM",
-      "city": "Costa Mesa",
+      "dealer": "Puente Hills Hyundai",
+      "city": "City of Industry",
       "state": "CA",
-      "zip": "92626",
-      "vdp_url": "https://www.autolist.com/hyundai-ioniq+5#vin=7YAKPDDC9SY029896",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKPDDC9SY029896&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKPDDC9SY029896-1.jpg",
+      "zip": "91748",
+      "vdp_url": "https://www.phhyundai.com/inventory/certified-used-2026-hyundai-ioniq-5-sel-rwd-4d-sport-utility-7yakn4da4ty044957/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA4TY044957&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA4TY044957-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T03:20:06.273Z",
-      "last_seen_at": "2026-12-13T05:06:23.445Z",
-      "updated_at": "2026-12-13T05:06:23.445Z",
+      "first_seen_at": "2026-11-14T03:20:06.271Z",
+      "last_seen_at": "2026-12-15T10:38:30.972Z",
+      "updated_at": "2026-12-15T10:38:30.972Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 39599,
-          "recordedAt": "2026-10-29 19:25:48"
+          "price": 36120,
+          "recordedAt": "2026-11-06 07:15:43"
         },
         {
-          "price": 39299,
-          "recordedAt": "2026-12-02T11:38:02.550Z"
+          "price": 35120,
+          "recordedAt": "2026-11-18T21:08:59.604Z"
         },
         {
-          "price": 39214,
-          "recordedAt": "2026-12-10T03:58:15.018Z"
+          "price": 35178,
+          "recordedAt": "2026-12-03T15:41:35.060Z"
         },
         {
-          "price": 38999,
-          "recordedAt": "2026-12-13T05:06:23.445Z"
+          "price": 35120,
+          "recordedAt": "2026-12-04T21:24:01.362Z"
         }
       ]
     },
@@ -2756,7 +2972,7 @@
       "price": 37599,
       "previous_price": 37814,
       "base_msrp": 55500,
-      "miles": 17021,
+      "miles": 17037,
       "condition": "used",
       "dealer": "Ever Cars CM",
       "city": "Costa Mesa",
@@ -2769,8 +2985,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-15T19:16:27.023Z",
-      "last_seen_at": "2026-12-13T05:06:23.445Z",
-      "updated_at": "2026-12-13T05:06:23.445Z",
+      "last_seen_at": "2026-12-15T10:38:30.972Z",
+      "updated_at": "2026-12-15T10:38:30.972Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2818,8 +3034,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-26T22:09:59.950Z",
-      "last_seen_at": "2026-12-13T05:06:23.444Z",
-      "updated_at": "2026-12-13T05:06:23.444Z",
+      "last_seen_at": "2026-12-15T10:38:30.972Z",
+      "updated_at": "2026-12-15T10:38:30.972Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2875,8 +3091,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-24T22:56:21.270Z",
-      "last_seen_at": "2026-12-13T05:06:23.443Z",
-      "updated_at": "2026-12-13T05:06:23.443Z",
+      "last_seen_at": "2026-12-15T10:38:30.970Z",
+      "updated_at": "2026-12-15T10:38:30.970Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2894,47 +3110,6 @@
         {
           "price": 29899,
           "recordedAt": "2026-12-13T05:06:23.443Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKR4DA6SY001319",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "Limited",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White Matte",
-      "interior_color": "Black",
-      "price": 34681,
-      "previous_price": 35989,
-      "base_msrp": 54300,
-      "miles": 27374,
-      "condition": "used",
-      "dealer": "Downey Hyundai",
-      "city": "Downey",
-      "state": "CA",
-      "zip": "90241",
-      "vdp_url": "https://www.downeyhyundai.com/auto/used-2025-hyundai-ioniq-5-limited/127393364/",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA6SY001319&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DA6SY001319-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-26T22:09:59.947Z",
-      "last_seen_at": "2026-12-13T05:06:23.442Z",
-      "updated_at": "2026-12-13T05:06:23.442Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 35989,
-          "recordedAt": "2026-11-24 21:56:17"
-        },
-        {
-          "price": 34681,
-          "recordedAt": "2026-11-28T20:47:49.989Z"
         }
       ]
     },
@@ -2965,8 +3140,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-10T03:58:15.014Z",
-      "last_seen_at": "2026-12-13T05:06:23.442Z",
-      "updated_at": "2026-12-13T05:06:23.442Z",
+      "last_seen_at": "2026-12-15T10:38:30.970Z",
+      "updated_at": "2026-12-15T10:38:30.970Z",
       "removed_at": null,
       "price_history": [
         {
@@ -2980,52 +3155,48 @@
       ]
     },
     {
-      "vin": "7YAKN4DAXTY042193",
-      "year": 2026,
+      "vin": "7YAKR4DA6SY001319",
+      "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "SEL",
+      "trim": "Limited",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Blue",
+      "exterior_color": "Atlas White Matte",
       "interior_color": "Black",
-      "price": 36000,
-      "previous_price": 36878,
-      "base_msrp": 39800,
-      "miles": 3782,
+      "price": 34681,
+      "previous_price": 35989,
+      "base_msrp": 54300,
+      "miles": 27374,
       "condition": "used",
-      "dealer": "Huntington Beach Hyundai",
-      "city": "Huntington Beach",
+      "dealer": "Downey Hyundai",
+      "city": "Downey",
       "state": "CA",
-      "zip": "92647",
-      "vdp_url": "https://huntingtonbeachhyundai.com/certified/Hyundai/2026-Hyundai-IONIQ-5--36425194ac1821046063ba7c17d46d67.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXTY042193&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DAXTY042193-1.jpg",
+      "zip": "90241",
+      "vdp_url": "https://www.downeyhyundai.com/auto/used-2025-hyundai-ioniq-5-limited/127393364/",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA6SY001319&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DA6SY001319-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-04T21:24:01.696Z",
-      "last_seen_at": "2026-12-13T05:06:23.441Z",
-      "updated_at": "2026-12-13T05:06:23.441Z",
+      "first_seen_at": "2026-11-26T22:09:59.947Z",
+      "last_seen_at": "2026-12-15T10:38:30.969Z",
+      "updated_at": "2026-12-15T10:38:30.969Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 37,
-          "recordedAt": "2026-12-03 00:00:00"
+          "price": 35989,
+          "recordedAt": "2026-11-24 21:56:17"
         },
         {
-          "price": 36878,
-          "recordedAt": "2026-12-06T21:07:48.831Z"
-        },
-        {
-          "price": 36000,
-          "recordedAt": "2026-12-10T03:58:14.546Z"
+          "price": 34681,
+          "recordedAt": "2026-11-28T20:47:49.989Z"
         }
       ]
     },
     {
-      "vin": "7YAKN4DAXSY028941",
+      "vin": "7YAKN4DAXSY039812",
       "year": 2025,
       "make": "Hyundai",
       "model": "Ioniq 5",
@@ -3033,219 +3204,100 @@
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "White",
+      "exterior_color": "Ecotronic Gray Matte",
       "interior_color": "Black",
-      "price": 37998,
+      "price": 26984,
       "previous_price": null,
       "base_msrp": 49600,
-      "miles": 5769,
+      "miles": 10867,
       "condition": "used",
-      "dealer": "CarMax - Gabriel Valley Duarte",
-      "city": "Duarte",
+      "dealer": "California Motor Trade",
+      "city": "Norco",
       "state": "CA",
-      "zip": "91010",
-      "vdp_url": "https://www.carmax.com/car/29348066",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXSY028941&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DAXSY028941-1.jpg",
+      "zip": "92860",
+      "vdp_url": "https://www.cmtcars3.com/pre-owned-cars/detail/x/1609196",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXSY039812&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DAXSY039812-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-13T05:06:23.440Z",
-      "last_seen_at": "2026-12-13T05:06:23.440Z",
-      "updated_at": "2026-12-13T05:06:23.440Z",
+      "first_seen_at": "2026-12-02T11:38:02.879Z",
+      "last_seen_at": "2026-12-15T10:38:30.968Z",
+      "updated_at": "2026-12-15T10:38:30.968Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 37998,
-          "recordedAt": "2026-12-09 00:00:00"
+          "price": 26984,
+          "recordedAt": "2026-10-28 09:32:53"
         }
       ]
     },
     {
-      "vin": "7YAKN4DA4TY044957",
+      "vin": "7YAKR4DA5TY045927",
       "year": 2026,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "SEL",
+      "trim": "Limited",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Turquoise",
-      "interior_color": "Black",
-      "price": 35120,
-      "previous_price": 35178,
-      "base_msrp": 39800,
-      "miles": 8351,
-      "condition": "used",
-      "dealer": "Puente Hills Hyundai",
-      "city": "City Of Industry",
-      "state": "CA",
-      "zip": "91748",
-      "vdp_url": "https://www.phhyundai.com/inventory/certified-used-2026-hyundai-ioniq-5-sel-rwd-4d-sport-utility-7yakn4da4ty044957/",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA4TY044957&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA4TY044957-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-14T03:20:06.271Z",
-      "last_seen_at": "2026-12-13T05:06:23.438Z",
-      "updated_at": "2026-12-13T05:06:23.438Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 36120,
-          "recordedAt": "2026-11-06 07:15:43"
-        },
-        {
-          "price": 35120,
-          "recordedAt": "2026-11-18T21:08:59.604Z"
-        },
-        {
-          "price": 35178,
-          "recordedAt": "2026-12-03T15:41:35.060Z"
-        },
-        {
-          "price": 35120,
-          "recordedAt": "2026-12-04T21:24:01.362Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA1SY024521",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Black",
+      "exterior_color": "Atlas White",
       "interior_color": "Gray",
-      "price": 36998,
-      "previous_price": null,
-      "base_msrp": 49600,
-      "miles": 6272,
+      "price": 42522,
+      "previous_price": 42400,
+      "base_msrp": 45075,
+      "miles": 7519,
       "condition": "used",
-      "dealer": "CarMax - Torrance",
-      "city": "Torrance",
+      "dealer": "AutoNation Hyundai Carlsbad",
+      "city": "Carlsbad",
       "state": "CA",
-      "zip": "90504",
-      "vdp_url": "https://www.carmax.com/car/29289036",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA1SY024521&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA1SY024521-1.jpg",
+      "zip": "92008",
+      "vdp_url": "https://autonationvolkswagencarlsbad.com/used/Hyundai/2026-Hyundai-IONIQ-5-c1d4a177ac1819adb1fb43181f0c231b.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA5TY045927&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DA5TY045927-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-04T21:24:01.697Z",
-      "last_seen_at": "2026-12-13T05:06:23.438Z",
-      "updated_at": "2026-12-13T05:06:23.438Z",
+      "first_seen_at": "2026-11-14T02:40:00.127Z",
+      "last_seen_at": "2026-12-15T10:38:30.530Z",
+      "updated_at": "2026-12-15T10:38:30.530Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 36998,
-          "recordedAt": "2026-12-03 20:02:06"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA0TY051307",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Blue",
-      "interior_color": "Gray",
-      "price": 37998,
-      "previous_price": 38998,
-      "base_msrp": 39800,
-      "miles": 1149,
-      "condition": "used",
-      "dealer": "CarMax - LAX",
-      "city": "Inglewood",
-      "state": "CA",
-      "zip": "90301",
-      "vdp_url": "https://www.carmax.com/car/29288390",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA0TY051307&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA0TY051307-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-14T03:20:06.278Z",
-      "last_seen_at": "2026-12-13T05:06:23.437Z",
-      "updated_at": "2026-12-13T05:06:23.437Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 38998,
-          "recordedAt": "2026-11-04 16:48:03"
+          "price": 43116,
+          "recordedAt": "2026-11-08 19:05:59"
         },
         {
-          "price": 37998,
-          "recordedAt": "2026-11-18T21:08:59.987Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA9VY075771",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Abyss Black",
-      "interior_color": "Black",
-      "price": 35799,
-      "previous_price": 35500,
-      "base_msrp": 40300,
-      "miles": 8,
-      "condition": "used",
-      "dealer": "Hyundai Of Las Vegas",
-      "city": "Las Vegas",
-      "state": "NV",
-      "zip": "89117",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Hyundai/2027-Hyundai-IONIQ-5-dcffc540ac1825ab02ff5b2e3a4cad22.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA9VY075771&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA9VY075771-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-15T19:16:27.269Z",
-      "last_seen_at": "2026-12-13T05:06:23.436Z",
-      "updated_at": "2026-12-13T05:06:23.436Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 36500,
-          "recordedAt": "2026-11-14 16:29:58"
+          "price": 42994,
+          "recordedAt": "2026-11-15T19:16:27.275Z"
         },
         {
-          "price": 37299,
-          "recordedAt": "2026-11-16T22:46:55.598Z"
+          "price": 43116,
+          "recordedAt": "2026-11-18T21:08:59.598Z"
         },
         {
-          "price": 36000,
-          "recordedAt": "2026-11-23T11:10:50.445Z"
+          "price": 42994,
+          "recordedAt": "2026-11-22T20:12:10.199Z"
         },
         {
-          "price": 36799,
-          "recordedAt": "2026-11-24T22:56:20.794Z"
+          "price": 43116,
+          "recordedAt": "2026-11-23T11:10:50.441Z"
         },
         {
-          "price": 36299,
-          "recordedAt": "2026-12-01T03:38:33.434Z"
+          "price": 42994,
+          "recordedAt": "2026-11-26T22:09:59.949Z"
         },
         {
-          "price": 35500,
-          "recordedAt": "2026-12-08T02:49:47.519Z"
+          "price": 42522,
+          "recordedAt": "2026-11-28T20:47:49.500Z"
         },
         {
-          "price": 35799,
-          "recordedAt": "2026-12-10T03:58:14.549Z"
+          "price": 42400,
+          "recordedAt": "2026-11-29T21:11:17.891Z"
+        },
+        {
+          "price": 42522,
+          "recordedAt": "2026-12-01T03:38:33.433Z"
         }
       ]
     },
@@ -3276,8 +3328,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T03:20:06.276Z",
-      "last_seen_at": "2026-12-13T05:06:23.058Z",
-      "updated_at": "2026-12-13T05:06:23.058Z",
+      "last_seen_at": "2026-12-15T10:38:30.529Z",
+      "updated_at": "2026-12-15T10:38:30.529Z",
       "removed_at": null,
       "price_history": [
         {
@@ -3323,169 +3375,6 @@
       ]
     },
     {
-      "vin": "7YAKN4DA4VY075306",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Cyber Gray",
-      "interior_color": "Black",
-      "price": 36799,
-      "previous_price": 36500,
-      "base_msrp": 40300,
-      "miles": 5,
-      "condition": "used",
-      "dealer": "Hyundai Of Las Vegas",
-      "city": "Las Vegas",
-      "state": "NV",
-      "zip": "89117",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Hyundai/2027-Hyundai-IONIQ-5-dcffccfbac18199a12c5e53128cf32f7.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA4VY075306&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA4VY075306-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-15T19:16:27.267Z",
-      "last_seen_at": "2026-12-13T05:06:23.058Z",
-      "updated_at": "2026-12-13T05:06:23.058Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 37000,
-          "recordedAt": "2026-11-14 16:29:58"
-        },
-        {
-          "price": 37799,
-          "recordedAt": "2026-11-16T22:46:55.598Z"
-        },
-        {
-          "price": 36800,
-          "recordedAt": "2026-11-23T11:10:50.444Z"
-        },
-        {
-          "price": 37599,
-          "recordedAt": "2026-11-24T22:56:20.794Z"
-        },
-        {
-          "price": 37299,
-          "recordedAt": "2026-12-01T03:38:33.433Z"
-        },
-        {
-          "price": 36500,
-          "recordedAt": "2026-12-08T02:49:47.460Z"
-        },
-        {
-          "price": 36799,
-          "recordedAt": "2026-12-10T03:58:14.548Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DAXTY049709",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Cyber Gray",
-      "interior_color": "Black",
-      "price": 35176,
-      "previous_price": 34995,
-      "base_msrp": 39800,
-      "miles": 11539,
-      "condition": "cpo",
-      "dealer": "Keyes Hyundai of Mission Hills",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "91345",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2026-Hyundai-IONIQ-5-f6622c17ac18191cd126ee727b3a7c79.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXTY049709&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DAXTY049709-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-14T03:14:36.636Z",
-      "last_seen_at": "2026-12-13T05:06:23.057Z",
-      "updated_at": "2026-12-13T05:06:23.057Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 36400,
-          "recordedAt": "2026-10-01 03:51:16"
-        },
-        {
-          "price": 35995,
-          "recordedAt": "2026-11-15T19:16:27.270Z"
-        },
-        {
-          "price": 35777,
-          "recordedAt": "2026-11-21T19:58:20.903Z"
-        },
-        {
-          "price": 35288,
-          "recordedAt": "2026-11-26T22:09:59.946Z"
-        },
-        {
-          "price": 35469,
-          "recordedAt": "2026-12-01T03:38:33.432Z"
-        },
-        {
-          "price": 35288,
-          "recordedAt": "2026-12-02T11:38:02.526Z"
-        },
-        {
-          "price": 34995,
-          "recordedAt": "2026-12-08T02:49:47.540Z"
-        },
-        {
-          "price": 35176,
-          "recordedAt": "2026-12-10T03:58:14.547Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA9SY023990",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Abyss Black",
-      "interior_color": "Black",
-      "price": 33916,
-      "previous_price": null,
-      "base_msrp": 49600,
-      "miles": 3301,
-      "condition": "cpo",
-      "dealer": "Puente Hills Hyundai",
-      "city": "City of Industry",
-      "state": "CA",
-      "zip": "91748",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2025-Hyundai-IONIQ-5-2a8c3c02ac18162db87f19eb0ec29dd7.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA9SY023990&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA9SY023990-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-29T21:11:17.898Z",
-      "last_seen_at": "2026-12-13T05:06:23.056Z",
-      "updated_at": "2026-12-13T05:06:23.056Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 33916,
-          "recordedAt": "2026-11-29 11:28:55"
-        }
-      ]
-    },
-    {
       "vin": "7YAKN4DA5TY045017",
       "year": 2026,
       "make": "Hyundai",
@@ -3496,8 +3385,8 @@
       "fuel": "Electric",
       "exterior_color": "Abyss Black",
       "interior_color": "Black",
-      "price": 33822,
-      "previous_price": 36140,
+      "price": 32923,
+      "previous_price": 33822,
       "base_msrp": 39800,
       "miles": 16631,
       "condition": "used",
@@ -3512,8 +3401,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-06T21:07:48.826Z",
-      "last_seen_at": "2026-12-13T05:06:23.056Z",
-      "updated_at": "2026-12-13T05:06:23.056Z",
+      "last_seen_at": "2026-12-15T10:38:30.529Z",
+      "updated_at": "2026-12-15T10:38:30.529Z",
       "removed_at": null,
       "price_history": [
         {
@@ -3527,43 +3416,10 @@
         {
           "price": 33822,
           "recordedAt": "2026-12-11T06:26:55.919Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA5TY044238",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Lucid Blue",
-      "interior_color": "Black",
-      "price": 36140,
-      "previous_price": null,
-      "base_msrp": 39800,
-      "miles": 12289,
-      "condition": "used",
-      "dealer": "Garden Grove Hyundai",
-      "city": "Garden Grove",
-      "state": "CA",
-      "zip": "92844",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Hyundai/2026-Hyundai-IONIQ-5-5897d412ac1858097af3a71e41e33a6a.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA5TY044238&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA5TY044238-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-10T03:58:14.540Z",
-      "last_seen_at": "2026-12-13T05:06:23.055Z",
-      "updated_at": "2026-12-13T05:06:23.055Z",
-      "removed_at": null,
-      "price_history": [
+        },
         {
-          "price": 36140,
-          "recordedAt": "2026-12-09 02:40:51"
+          "price": 32923,
+          "recordedAt": "2026-12-15T10:38:30.529Z"
         }
       ]
     },
@@ -3594,8 +3450,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T03:14:36.657Z",
-      "last_seen_at": "2026-12-13T05:06:23.054Z",
-      "updated_at": "2026-12-13T05:06:23.054Z",
+      "last_seen_at": "2026-12-15T10:38:30.528Z",
+      "updated_at": "2026-12-15T10:38:30.528Z",
       "removed_at": null,
       "price_history": [
         {
@@ -3621,51 +3477,6 @@
         {
           "price": 34500,
           "recordedAt": "2026-12-10T03:58:14.544Z"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKN4DA1TY042440",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White",
-      "interior_color": "Black",
-      "price": 35000,
-      "previous_price": 36378,
-      "base_msrp": 39800,
-      "miles": 9432,
-      "condition": "cpo",
-      "dealer": "Huntington Beach Hyundai",
-      "city": "Huntington Beach",
-      "state": "CA",
-      "zip": "92647",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2026-Hyundai-IONIQ-5-364252fdac184e8ee10f99ebf79f1bc8.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA1TY042440&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DA1TY042440-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-12-03T15:41:35.067Z",
-      "last_seen_at": "2026-12-13T05:06:23.053Z",
-      "updated_at": "2026-12-13T05:06:23.053Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 36500,
-          "recordedAt": "2026-12-03 02:49:35"
-        },
-        {
-          "price": 36378,
-          "recordedAt": "2026-12-04T21:24:01.697Z"
-        },
-        {
-          "price": 35000,
-          "recordedAt": "2026-12-10T03:58:14.542Z"
         }
       ]
     },
@@ -3696,8 +3507,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-12-03T15:41:35.067Z",
-      "last_seen_at": "2026-12-13T05:06:23.053Z",
-      "updated_at": "2026-12-13T05:06:23.053Z",
+      "last_seen_at": "2026-12-15T10:38:30.528Z",
+      "updated_at": "2026-12-15T10:38:30.528Z",
       "removed_at": null,
       "price_history": [
         {
@@ -3715,145 +3526,88 @@
       ]
     },
     {
-      "vin": "7YAKM4DA3SY001633",
-      "year": 2025,
+      "vin": "7YAKN4DA5TY044238",
+      "year": 2026,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "SE",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
-      "fuel": "Electric",
-      "exterior_color": "Atlas White",
-      "interior_color": "Black",
-      "price": 29144,
-      "previous_price": null,
-      "base_msrp": 46650,
-      "miles": 10789,
-      "condition": "cpo",
-      "dealer": "Puente Hills Hyundai",
-      "city": "City of Industry",
-      "state": "CA",
-      "zip": "91748",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2025-Hyundai-IONIQ-5-36c6791eac1824b5c543d247ef2cec1b.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA3SY001633&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKM4DA3SY001633-1.jpg",
-      "is_starred": false,
-      "notes": "",
-      "source": "autodev",
-      "first_seen_at": "2026-11-29T21:11:17.897Z",
-      "last_seen_at": "2026-12-13T05:06:23.051Z",
-      "updated_at": "2026-12-13T05:06:23.051Z",
-      "removed_at": null,
-      "price_history": [
-        {
-          "price": 29144,
-          "recordedAt": "2026-11-29 11:28:55"
-        }
-      ]
-    },
-    {
-      "vin": "7YAKM4DB9SY009261",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SE Standard Range",
+      "trim": "SEL",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
       "exterior_color": "Lucid Blue",
       "interior_color": "Black",
-      "price": 31034,
-      "previous_price": null,
-      "base_msrp": 42600,
-      "miles": 349,
-      "condition": "cpo",
-      "dealer": "Puente Hills Hyundai",
-      "city": "City of Industry",
+      "price": 34022,
+      "previous_price": 36140,
+      "base_msrp": 39800,
+      "miles": 12289,
+      "condition": "used",
+      "dealer": "Garden Grove Hyundai",
+      "city": "Garden Grove",
       "state": "CA",
-      "zip": "91748",
-      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2025-Hyundai-IONIQ-5-34da2324ac1850321a65dea25b4a5ce2.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DB9SY009261&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKM4DB9SY009261-1.jpg",
+      "zip": "92844",
+      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/used/Hyundai/2026-Hyundai-IONIQ-5-5897d412ac1858097af3a71e41e33a6a.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA5TY044238&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA5TY044238-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-29T21:11:17.897Z",
-      "last_seen_at": "2026-12-13T05:06:23.051Z",
-      "updated_at": "2026-12-13T05:06:23.051Z",
+      "first_seen_at": "2026-12-10T03:58:14.540Z",
+      "last_seen_at": "2026-12-15T10:38:30.529Z",
+      "updated_at": "2026-12-15T10:38:30.528Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 31034,
-          "recordedAt": "2026-11-29 11:28:55"
+          "price": 36140,
+          "recordedAt": "2026-12-09 02:40:51"
+        },
+        {
+          "price": 34022,
+          "recordedAt": "2026-12-15T10:38:30.529Z"
         }
       ]
     },
     {
-      "vin": "7YAKR4DA5TY045927",
+      "vin": "7YAKN4DA1TY042440",
       "year": 2026,
       "make": "Hyundai",
       "model": "Ioniq 5",
-      "trim": "Limited",
+      "trim": "SEL",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
       "exterior_color": "Atlas White",
-      "interior_color": "Gray",
-      "price": 42522,
-      "previous_price": 42400,
-      "base_msrp": 45075,
-      "miles": 7519,
-      "condition": "used",
-      "dealer": "AutoNation Hyundai Carlsbad",
-      "city": "Carlsbad",
+      "interior_color": "Black",
+      "price": 35000,
+      "previous_price": 36378,
+      "base_msrp": 39800,
+      "miles": 9432,
+      "condition": "cpo",
+      "dealer": "Huntington Beach Hyundai",
+      "city": "Huntington Beach",
       "state": "CA",
-      "zip": "92008",
-      "vdp_url": "https://autonationvolkswagencarlsbad.com/used/Hyundai/2026-Hyundai-IONIQ-5-c1d4a177ac1819adb1fb43181f0c231b.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA5TY045927&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKR4DA5TY045927-1.jpg",
+      "zip": "92647",
+      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2026-Hyundai-IONIQ-5-364252fdac184e8ee10f99ebf79f1bc8.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA1TY042440&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA1TY042440-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T02:40:00.127Z",
-      "last_seen_at": "2026-12-13T05:06:23.050Z",
-      "updated_at": "2026-12-13T05:06:23.050Z",
+      "first_seen_at": "2026-12-03T15:41:35.067Z",
+      "last_seen_at": "2026-12-15T10:38:30.528Z",
+      "updated_at": "2026-12-15T10:38:30.527Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 43116,
-          "recordedAt": "2026-11-08 19:05:59"
+          "price": 36500,
+          "recordedAt": "2026-12-03 02:49:35"
         },
         {
-          "price": 42994,
-          "recordedAt": "2026-11-15T19:16:27.275Z"
+          "price": 36378,
+          "recordedAt": "2026-12-04T21:24:01.697Z"
         },
         {
-          "price": 43116,
-          "recordedAt": "2026-11-18T21:08:59.598Z"
-        },
-        {
-          "price": 42994,
-          "recordedAt": "2026-11-22T20:12:10.199Z"
-        },
-        {
-          "price": 43116,
-          "recordedAt": "2026-11-23T11:10:50.441Z"
-        },
-        {
-          "price": 42994,
-          "recordedAt": "2026-11-26T22:09:59.949Z"
-        },
-        {
-          "price": 42522,
-          "recordedAt": "2026-11-28T20:47:49.500Z"
-        },
-        {
-          "price": 42400,
-          "recordedAt": "2026-11-29T21:11:17.891Z"
-        },
-        {
-          "price": 42522,
-          "recordedAt": "2026-12-01T03:38:33.433Z"
+          "price": 35000,
+          "recordedAt": "2026-12-10T03:58:14.542Z"
         }
       ]
     },
@@ -3884,8 +3638,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-18T21:08:59.597Z",
-      "last_seen_at": "2026-12-13T05:06:23.049Z",
-      "updated_at": "2026-12-13T05:06:23.049Z",
+      "last_seen_at": "2026-12-15T10:38:30.526Z",
+      "updated_at": "2026-12-15T10:38:30.526Z",
       "removed_at": null,
       "price_history": [
         {
@@ -3945,8 +3699,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-19T21:14:07.104Z",
-      "last_seen_at": "2026-12-13T05:06:23.048Z",
-      "updated_at": "2026-12-13T05:06:23.048Z",
+      "last_seen_at": "2026-12-15T10:38:30.526Z",
+      "updated_at": "2026-12-15T10:38:30.526Z",
       "removed_at": null,
       "price_history": [
         {
@@ -3980,6 +3734,43 @@
       ]
     },
     {
+      "vin": "7YAKN4DA9SY023990",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Abyss Black",
+      "interior_color": "Black",
+      "price": 33916,
+      "previous_price": null,
+      "base_msrp": 49600,
+      "miles": 3301,
+      "condition": "cpo",
+      "dealer": "Puente Hills Hyundai",
+      "city": "City of Industry",
+      "state": "CA",
+      "zip": "91748",
+      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2025-Hyundai-IONIQ-5-2a8c3c02ac18162db87f19eb0ec29dd7.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA9SY023990&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA9SY023990-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-29T21:11:17.898Z",
+      "last_seen_at": "2026-12-15T10:38:30.526Z",
+      "updated_at": "2026-12-15T10:38:30.526Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 33916,
+          "recordedAt": "2026-11-29 11:28:55"
+        }
+      ]
+    },
+    {
       "vin": "7YAKN4DA3SY007977",
       "year": 2025,
       "make": "Hyundai",
@@ -4006,8 +3797,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-14T02:40:00.126Z",
-      "last_seen_at": "2026-12-13T05:06:23.047Z",
-      "updated_at": "2026-12-13T05:06:23.047Z",
+      "last_seen_at": "2026-12-15T10:38:30.525Z",
+      "updated_at": "2026-12-15T10:38:30.525Z",
       "removed_at": null,
       "price_history": [
         {
@@ -4057,6 +3848,344 @@
       ]
     },
     {
+      "vin": "7YAKM4DA3SY001633",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SE",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Atlas White",
+      "interior_color": "Black",
+      "price": 29144,
+      "previous_price": null,
+      "base_msrp": 46650,
+      "miles": 10789,
+      "condition": "cpo",
+      "dealer": "Puente Hills Hyundai",
+      "city": "City of Industry",
+      "state": "CA",
+      "zip": "91748",
+      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2025-Hyundai-IONIQ-5-36c6791eac1824b5c543d247ef2cec1b.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA3SY001633&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKM4DA3SY001633-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-29T21:11:17.897Z",
+      "last_seen_at": "2026-12-15T10:38:30.525Z",
+      "updated_at": "2026-12-15T10:38:30.525Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 29144,
+          "recordedAt": "2026-11-29 11:28:55"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKM4DB9SY009261",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SE Standard Range",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Lucid Blue",
+      "interior_color": "Black",
+      "price": 31034,
+      "previous_price": null,
+      "base_msrp": 42600,
+      "miles": 349,
+      "condition": "cpo",
+      "dealer": "Puente Hills Hyundai",
+      "city": "City of Industry",
+      "state": "CA",
+      "zip": "91748",
+      "vdp_url": "https://greenwayhyundaioftheshoalstuscumbia.cms.dealer.com/certified/Hyundai/2025-Hyundai-IONIQ-5-34da2324ac1850321a65dea25b4a5ce2.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DB9SY009261&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKM4DB9SY009261-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-29T21:11:17.897Z",
+      "last_seen_at": "2026-12-15T10:38:30.525Z",
+      "updated_at": "2026-12-15T10:38:30.525Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 31034,
+          "recordedAt": "2026-11-29 11:28:55"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKM4DA4SY015234",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SE",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Digital Teal",
+      "interior_color": "Black",
+      "price": 29995,
+      "previous_price": 27905,
+      "base_msrp": 46650,
+      "miles": 11650,
+      "condition": "used",
+      "dealer": "Victorville Hyundai",
+      "city": "Victorville",
+      "state": "CA",
+      "zip": "92392",
+      "vdp_url": "https://victorvillehyundai.com/used/Hyundai/2025-Hyundai-IONIQ-5-victorville-ca-b3b84ebbac180a2076b815d1ac2f819b.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA4SY015234&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKM4DA4SY015234-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T03:14:36.657Z",
+      "last_seen_at": "2026-12-15T10:38:30.524Z",
+      "updated_at": "2026-12-15T10:38:30.524Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 29995,
+          "recordedAt": "2026-11-07 02:32:27"
+        },
+        {
+          "price": 29103,
+          "recordedAt": "2026-11-15T19:16:27.293Z"
+        },
+        {
+          "price": 29995,
+          "recordedAt": "2026-11-18T21:09:00.343Z"
+        },
+        {
+          "price": 27905,
+          "recordedAt": "2026-12-01T03:38:33.428Z"
+        },
+        {
+          "price": 29995,
+          "recordedAt": "2026-12-02T11:38:02.885Z"
+        },
+        {
+          "price": 29103,
+          "recordedAt": "2026-12-08T02:49:47.559Z"
+        },
+        {
+          "price": 27905,
+          "recordedAt": "2026-12-10T03:58:14.539Z"
+        },
+        {
+          "price": 29995,
+          "recordedAt": "2026-12-11T06:26:55.908Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA4VY075306",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Cyber Gray",
+      "interior_color": "Black",
+      "price": 35000,
+      "previous_price": 36799,
+      "base_msrp": 40300,
+      "miles": 5,
+      "condition": "used",
+      "dealer": "Hyundai Of Las Vegas",
+      "city": "Las Vegas",
+      "state": "NV",
+      "zip": "89117",
+      "vdp_url": "https://hyundaioflasvegas.com/used/Hyundai/2027-Hyundai-IONIQ-5-dcffccfbac18199a12c5e53128cf32f7.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA4VY075306&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA4VY075306-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-15T19:16:27.267Z",
+      "last_seen_at": "2026-12-15T10:38:30.524Z",
+      "updated_at": "2026-12-15T10:38:30.524Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 37000,
+          "recordedAt": "2026-11-14 16:29:58"
+        },
+        {
+          "price": 37799,
+          "recordedAt": "2026-11-16T22:46:55.598Z"
+        },
+        {
+          "price": 36800,
+          "recordedAt": "2026-11-23T11:10:50.444Z"
+        },
+        {
+          "price": 37599,
+          "recordedAt": "2026-11-24T22:56:20.794Z"
+        },
+        {
+          "price": 37299,
+          "recordedAt": "2026-12-01T03:38:33.433Z"
+        },
+        {
+          "price": 36500,
+          "recordedAt": "2026-12-08T02:49:47.460Z"
+        },
+        {
+          "price": 36799,
+          "recordedAt": "2026-12-10T03:58:14.548Z"
+        },
+        {
+          "price": 35000,
+          "recordedAt": "2026-12-15T10:38:30.524Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DA9VY075771",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Abyss Black",
+      "interior_color": "Black",
+      "price": 35000,
+      "previous_price": 35799,
+      "base_msrp": 40300,
+      "miles": 8,
+      "condition": "used",
+      "dealer": "Hyundai Of Las Vegas",
+      "city": "Las Vegas",
+      "state": "NV",
+      "zip": "89117",
+      "vdp_url": "https://hyundaioflasvegas.com/used/Hyundai/2027-Hyundai-IONIQ-5-dcffc540ac1825ab02ff5b2e3a4cad22.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA9VY075771&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DA9VY075771-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-15T19:16:27.269Z",
+      "last_seen_at": "2026-12-15T10:38:30.524Z",
+      "updated_at": "2026-12-15T10:38:30.524Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 36500,
+          "recordedAt": "2026-11-14 16:29:58"
+        },
+        {
+          "price": 37299,
+          "recordedAt": "2026-11-16T22:46:55.598Z"
+        },
+        {
+          "price": 36000,
+          "recordedAt": "2026-11-23T11:10:50.445Z"
+        },
+        {
+          "price": 36799,
+          "recordedAt": "2026-11-24T22:56:20.794Z"
+        },
+        {
+          "price": 36299,
+          "recordedAt": "2026-12-01T03:38:33.434Z"
+        },
+        {
+          "price": 35500,
+          "recordedAt": "2026-12-08T02:49:47.519Z"
+        },
+        {
+          "price": 35799,
+          "recordedAt": "2026-12-10T03:58:14.549Z"
+        },
+        {
+          "price": 35000,
+          "recordedAt": "2026-12-15T10:38:30.524Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DAXTY049709",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Cyber Gray",
+      "interior_color": "Black",
+      "price": 36860,
+      "previous_price": 35176,
+      "base_msrp": 39800,
+      "miles": 11539,
+      "condition": "cpo",
+      "dealer": "Keyes Hyundai of Mission Hills",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "91345",
+      "vdp_url": "https://mhhyundai.com/certified/Hyundai/2026-Hyundai-IONIQ-5-f6622c17ac18191cd126ee727b3a7c79.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXTY049709&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DAXTY049709-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T03:14:36.636Z",
+      "last_seen_at": "2026-12-15T10:38:30.523Z",
+      "updated_at": "2026-12-15T10:38:30.523Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 36400,
+          "recordedAt": "2026-10-01 03:51:16"
+        },
+        {
+          "price": 35995,
+          "recordedAt": "2026-11-15T19:16:27.270Z"
+        },
+        {
+          "price": 35777,
+          "recordedAt": "2026-11-21T19:58:20.903Z"
+        },
+        {
+          "price": 35288,
+          "recordedAt": "2026-11-26T22:09:59.946Z"
+        },
+        {
+          "price": 35469,
+          "recordedAt": "2026-12-01T03:38:33.432Z"
+        },
+        {
+          "price": 35288,
+          "recordedAt": "2026-12-02T11:38:02.526Z"
+        },
+        {
+          "price": 34995,
+          "recordedAt": "2026-12-08T02:49:47.540Z"
+        },
+        {
+          "price": 35176,
+          "recordedAt": "2026-12-10T03:58:14.547Z"
+        },
+        {
+          "price": 36860,
+          "recordedAt": "2026-12-15T10:38:30.523Z"
+        }
+      ]
+    },
+    {
       "vin": "7YAKN4DA7TY065897",
       "year": 2026,
       "make": "Hyundai",
@@ -4083,8 +4212,8 @@
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-18T21:09:00.344Z",
-      "last_seen_at": "2026-12-13T05:06:23.044Z",
-      "updated_at": "2026-12-13T05:06:23.044Z",
+      "last_seen_at": "2026-12-15T10:38:30.523Z",
+      "updated_at": "2026-12-15T10:38:30.523Z",
       "removed_at": null,
       "price_history": [
         {
@@ -4129,15 +4258,15 @@
       "city": "Las Vegas",
       "state": "NV",
       "zip": "89149",
-      "vdp_url": "https://lasvegasmini.com/used/Hyundai/2026-Hyundai-IONIQ-5-13a8a768ac18449392bcd32d9e08907b.htm",
+      "vdp_url": "https://bmwvegas.com/used/Hyundai/2026-Hyundai-IONIQ-5-13a8a768ac18449392bcd32d9e08907b.htm",
       "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DA9TY048549&partner=FRD_2",
       "primary_image": "https://retail.photos.vin/7YAKN4DA9TY048549-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
       "first_seen_at": "2026-11-26T22:09:59.948Z",
-      "last_seen_at": "2026-12-13T05:06:23.043Z",
-      "updated_at": "2026-12-13T05:06:23.043Z",
+      "last_seen_at": "2026-12-15T10:38:30.522Z",
+      "updated_at": "2026-12-15T10:38:30.522Z",
       "removed_at": null,
       "price_history": [
         {
@@ -4163,104 +4292,199 @@
       ]
     },
     {
-      "vin": "7YAKN4DAXSY039812",
+      "vin": "50EA1TEA5SA001643",
       "year": 2025,
-      "make": "Hyundai",
-      "model": "Ioniq 5",
-      "trim": "SEL",
-      "body_style": "SUV",
-      "drivetrain": "RWD",
+      "make": "Lucid",
+      "model": "Air",
+      "trim": "Touring",
+      "body_style": "Car",
+      "drivetrain": "AWD",
       "fuel": "Electric",
-      "exterior_color": "Ecotronic Gray Matte",
-      "interior_color": "Black",
-      "price": 26984,
+      "exterior_color": "Gray",
+      "interior_color": "Gray",
+      "price": 43940,
       "previous_price": null,
-      "base_msrp": 49600,
-      "miles": 10867,
+      "base_msrp": 78900,
+      "miles": 18472,
       "condition": "used",
-      "dealer": "California Motor Trade",
-      "city": "Norco",
+      "dealer": "Anaheim Pre Owned Cars",
+      "city": "West Covina",
       "state": "CA",
-      "zip": "92860",
-      "vdp_url": "https://www.cmtcars3.com/pre-owned-cars/detail/x/1609196",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXSY039812&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKN4DAXSY039812-1.jpg",
+      "zip": "91790",
+      "vdp_url": "https://www.pluginauto.com/pre-owned-cars/detail/x/1626826",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=50EA1TEA5SA001643&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/50EA1TEA5SA001643-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-12-02T11:38:02.879Z",
-      "last_seen_at": "2026-12-13T05:06:23.042Z",
-      "updated_at": "2026-12-13T05:06:23.042Z",
+      "first_seen_at": "2026-12-06T21:07:50.121Z",
+      "last_seen_at": "2026-12-13T05:06:25.189Z",
+      "updated_at": "2026-12-13T05:06:25.189Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 26984,
-          "recordedAt": "2026-10-28 09:32:53"
+          "price": 43940,
+          "recordedAt": "2026-12-02 17:00:12"
         }
       ]
     },
     {
-      "vin": "7YAKM4DA4SY015234",
+      "vin": "7YAKR4DA9SY000875",
       "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Black",
+      "interior_color": "Black",
+      "price": 40998,
+      "previous_price": null,
+      "base_msrp": 54300,
+      "miles": 5197,
+      "condition": "used",
+      "dealer": "CarMax - Serramonte",
+      "city": "Colma",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.carmax.com/car/29288388",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA9SY000875&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DA9SY000875-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-11-14T02:40:01.582Z",
+      "last_seen_at": "2026-12-13T05:06:24.879Z",
+      "updated_at": "2026-12-13T05:06:24.879Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 40998,
+          "recordedAt": "2026-11-01 01:06:46"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKM4DAXTY046084",
+      "year": 2026,
       "make": "Hyundai",
       "model": "Ioniq 5",
       "trim": "SE",
       "body_style": "SUV",
       "drivetrain": "RWD",
       "fuel": "Electric",
-      "exterior_color": "Digital Teal",
+      "exterior_color": "Gray",
       "interior_color": "Black",
-      "price": 29995,
-      "previous_price": 27905,
-      "base_msrp": 46650,
-      "miles": 11650,
+      "price": 28990,
+      "previous_price": null,
+      "base_msrp": 37500,
+      "miles": 24852,
       "condition": "used",
-      "dealer": "Victorville Hyundai",
-      "city": "Victorville",
+      "dealer": "Carvana",
+      "city": "Sacramento",
       "state": "CA",
-      "zip": "92392",
-      "vdp_url": "https://victorvillehyundai.com/used/Hyundai/2025-Hyundai-IONIQ-5-victorville-ca-b3b84ebbac180a2076b815d1ac2f819b.htm",
-      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKM4DA4SY015234&partner=FRD_2",
-      "primary_image": "https://retail.photos.vin/7YAKM4DA4SY015234-1.jpg",
+      "zip": "95823",
+      "vdp_url": "https://www.carvana.com/vehicle/4907649",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?partner=CVN_0&vin=7YAKM4DAXTY046084",
+      "primary_image": "https://retail.photos.vin/7YAKM4DAXTY046084-1.jpg",
       "is_starred": false,
       "notes": "",
       "source": "autodev",
-      "first_seen_at": "2026-11-14T03:14:36.657Z",
-      "last_seen_at": "2026-12-13T05:06:23.041Z",
-      "updated_at": "2026-12-13T05:06:23.041Z",
+      "first_seen_at": "2026-11-15T19:16:27.850Z",
+      "last_seen_at": "2026-12-13T05:06:24.876Z",
+      "updated_at": "2026-12-13T05:06:24.876Z",
       "removed_at": null,
       "price_history": [
         {
-          "price": 29995,
-          "recordedAt": "2026-11-07 02:32:27"
+          "price": 28990,
+          "recordedAt": "2026-11-12 16:47:31"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKR4DA7SY015228",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "Limited",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Turquoise",
+      "interior_color": "Black",
+      "price": 38800,
+      "previous_price": 38900,
+      "base_msrp": 54300,
+      "miles": 14118,
+      "condition": "used",
+      "dealer": "Century Auto",
+      "city": "Daly City",
+      "state": "CA",
+      "zip": "94014",
+      "vdp_url": "https://www.century-cars.com/pre-owned-cars/detail/x/1626735",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKR4DA7SY015228&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKR4DA7SY015228-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-04T21:24:02.461Z",
+      "last_seen_at": "2026-12-13T05:06:24.555Z",
+      "updated_at": "2026-12-13T05:06:24.555Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 38900,
+          "recordedAt": "2026-12-02 19:28:55"
         },
         {
-          "price": 29103,
-          "recordedAt": "2026-11-15T19:16:27.293Z"
+          "price": 38800,
+          "recordedAt": "2026-12-13T05:06:24.555Z"
+        }
+      ]
+    },
+    {
+      "vin": "7YAKN4DAXTY042193",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "trim": "SEL",
+      "body_style": "SUV",
+      "drivetrain": "RWD",
+      "fuel": "Electric",
+      "exterior_color": "Blue",
+      "interior_color": "Black",
+      "price": 36000,
+      "previous_price": 36878,
+      "base_msrp": 39800,
+      "miles": 3782,
+      "condition": "used",
+      "dealer": "Huntington Beach Hyundai",
+      "city": "Huntington Beach",
+      "state": "CA",
+      "zip": "92647",
+      "vdp_url": "https://huntingtonbeachhyundai.com/certified/Hyundai/2026-Hyundai-IONIQ-5--36425194ac1821046063ba7c17d46d67.htm",
+      "carfax_url": "https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=7YAKN4DAXTY042193&partner=FRD_2",
+      "primary_image": "https://retail.photos.vin/7YAKN4DAXTY042193-1.jpg",
+      "is_starred": false,
+      "notes": "",
+      "source": "autodev",
+      "first_seen_at": "2026-12-04T21:24:01.696Z",
+      "last_seen_at": "2026-12-13T05:06:23.441Z",
+      "updated_at": "2026-12-13T05:06:23.441Z",
+      "removed_at": null,
+      "price_history": [
+        {
+          "price": 37,
+          "recordedAt": "2026-12-03 00:00:00"
         },
         {
-          "price": 29995,
-          "recordedAt": "2026-11-18T21:09:00.343Z"
+          "price": 36878,
+          "recordedAt": "2026-12-06T21:07:48.831Z"
         },
         {
-          "price": 27905,
-          "recordedAt": "2026-12-01T03:38:33.428Z"
-        },
-        {
-          "price": 29995,
-          "recordedAt": "2026-12-02T11:38:02.885Z"
-        },
-        {
-          "price": 29103,
-          "recordedAt": "2026-12-08T02:49:47.559Z"
-        },
-        {
-          "price": 27905,
-          "recordedAt": "2026-12-10T03:58:14.539Z"
-        },
-        {
-          "price": 29995,
-          "recordedAt": "2026-12-11T06:26:55.908Z"
+          "price": 36000,
+          "recordedAt": "2026-12-10T03:58:14.546Z"
         }
       ]
     },
@@ -9924,20 +10148,20 @@
     }
   ],
   "kpis": {
-    "totalListings": 133,
-    "avgPrice": 38928,
+    "totalListings": 137,
+    "avgPrice": 38859,
     "minPrice": 499,
-    "priceDropsCount": 40,
-    "newTodayCount": 10,
+    "priceDropsCount": 41,
+    "newTodayCount": 4,
     "starredCount": 0,
     "soldCount": 91,
-    "lastCacheUpdate": "2026-12-13T05:06:25.469Z"
+    "lastCacheUpdate": "2026-12-15T10:38:34.282Z"
   },
   "facets": {
     "makes": [
       {
         "make": "Hyundai",
-        "count": 68
+        "count": 72
       },
       {
         "make": "Lucid",
@@ -9947,11 +10171,11 @@
     "states": [
       {
         "state": "CA",
-        "count": 125
+        "count": 128
       },
       {
         "state": "NV",
-        "count": 7
+        "count": 8
       },
       {
         "state": "AZ",
@@ -9961,18 +10185,18 @@
   },
   "quota": {
     "monthKey": "2026-12",
-    "used": 62,
+    "used": 69,
     "cap": 1000,
-    "remaining": 938,
+    "remaining": 931,
     "reserveBuffer": 50,
-    "autoSyncBudgetRemaining": 888,
-    "pctUsed": 6.2,
-    "dayOfMonth": 14,
+    "autoSyncBudgetRemaining": 881,
+    "pctUsed": 6.9,
+    "dayOfMonth": 15,
     "daysInMonth": 31,
-    "daysRemaining": 18,
-    "dailyBurnRate": 4.43,
-    "projectedMonthEnd": 137,
-    "safeDailyBudget": 52.1,
+    "daysRemaining": 17,
+    "dailyBurnRate": 4.6,
+    "projectedMonthEnd": 143,
+    "safeDailyBudget": 54.8,
     "dailyHistory": [
       {
         "day": "2026-12-01",
@@ -10018,6 +10242,11 @@
         "day": "2026-12-13",
         "live_calls": 7,
         "cached_or_demo": 0
+      },
+      {
+        "day": "2026-12-15",
+        "live_calls": 7,
+        "cached_or_demo": 0
       }
     ]
   },
@@ -10032,8 +10261,8 @@
     "zip": "",
     "distance": 300,
     "stateFilter": "",
-    "lastAutoSyncAt": "2026-12-13T05:06:25.469Z",
-    "lastLiveSyncAt": "2026-12-13T05:06:20.750Z",
+    "lastAutoSyncAt": "2026-12-15T10:38:34.283Z",
+    "lastLiveSyncAt": "2026-12-15T10:38:28.037Z",
     "watchlistPresets": [
       {
         "id": "ioniq5-91311",
@@ -10107,12 +10336,26 @@
   },
   "cacheStatus": {
     "isStale": false,
-    "lastAutoSyncAt": "2026-12-13T05:06:25.469Z",
+    "lastAutoSyncAt": "2026-12-15T10:38:34.283Z",
     "syncIntervalHours": 24,
     "liveApiConfigured": true,
     "mode": "live"
   },
   "snapshots": [
+    {
+      "id": 28,
+      "started_at": "2026-12-15T10:38:28.037Z",
+      "completed_at": "2026-12-15T10:38:34.283Z",
+      "trigger_type": "cli",
+      "mode": "live",
+      "calls_used": 7,
+      "listings_fetched": 94,
+      "new_listings": 4,
+      "price_drops": 10,
+      "status": "completed",
+      "error_message": null,
+      "query_summary": "[daily since 2026-12-13T05:06:20] ioniq5-91311:p1, ioniq5-91311:p2, ioniq5-91311:p3, ioniq5-94107:p1, ioniq5-94107:p2, lucid-air-91311:p1, lucid-air-94107:p1"
+    },
     {
       "id": 27,
       "started_at": "2026-12-13T05:06:20.750Z",
@@ -10266,23 +10509,93 @@
       "status": "completed",
       "error_message": null,
       "query_summary": "[daily since 2026-11-26T22:09:58] ioniq5-91311:p1, ioniq5-91311:p2, ioniq5-91311:p3, ioniq5-94107:p1, ioniq5-94107:p2, lucid-air-91311:p1, lucid-air-94107:p1"
-    },
-    {
-      "id": 16,
-      "started_at": "2026-11-26T22:09:58.407Z",
-      "completed_at": "2026-11-26T22:10:01.670Z",
-      "trigger_type": "cli",
-      "mode": "live",
-      "calls_used": 7,
-      "listings_fetched": 94,
-      "new_listings": 6,
-      "price_drops": 18,
-      "status": "completed",
-      "error_message": null,
-      "query_summary": "[daily since 2026-11-24T22:56:18] ioniq5-91311:p1, ioniq5-91311:p2, ioniq5-91311:p3, ioniq5-94107:p1, ioniq5-94107:p2, lucid-air-91311:p1, lucid-air-94107:p1"
     }
   ],
   "recentCalls": [
+    {
+      "id": 184,
+      "called_at": "2026-12-15T10:38:34.280Z",
+      "month_key": "2026-12",
+      "endpoint": "/listings",
+      "query_params": "vehicle.make=Lucid&vehicle.model=Air&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=94107&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-13T05%3A06%3A20-",
+      "status_code": 200,
+      "latency_ms": 394,
+      "rows_returned": 6,
+      "counted_against_quota": 1,
+      "trigger_type": "cli"
+    },
+    {
+      "id": 183,
+      "called_at": "2026-12-15T10:38:33.880Z",
+      "month_key": "2026-12",
+      "endpoint": "/listings",
+      "query_params": "vehicle.make=Lucid&vehicle.model=Air&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-13T05%3A06%3A20-",
+      "status_code": 200,
+      "latency_ms": 488,
+      "rows_returned": 14,
+      "counted_against_quota": 1,
+      "trigger_type": "cli"
+    },
+    {
+      "id": 182,
+      "called_at": "2026-12-15T10:38:33.387Z",
+      "month_key": "2026-12",
+      "endpoint": "/listings",
+      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=94107&distance=300&sort=updatedAt.desc&limit=20&page=2&updatedAt=2026-12-13T05%3A06%3A20-",
+      "status_code": 200,
+      "latency_ms": 1625,
+      "rows_returned": 12,
+      "counted_against_quota": 1,
+      "trigger_type": "cli"
+    },
+    {
+      "id": 181,
+      "called_at": "2026-12-15T10:38:31.754Z",
+      "month_key": "2026-12",
+      "endpoint": "/listings",
+      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=94107&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-13T05%3A06%3A20-",
+      "status_code": 200,
+      "latency_ms": 475,
+      "rows_returned": 20,
+      "counted_against_quota": 1,
+      "trigger_type": "cli"
+    },
+    {
+      "id": 180,
+      "called_at": "2026-12-15T10:38:31.223Z",
+      "month_key": "2026-12",
+      "endpoint": "/listings",
+      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=3&updatedAt=2026-12-13T05%3A06%3A20-",
+      "status_code": 200,
+      "latency_ms": 246,
+      "rows_returned": 2,
+      "counted_against_quota": 1,
+      "trigger_type": "cli"
+    },
+    {
+      "id": 179,
+      "called_at": "2026-12-15T10:38:30.968Z",
+      "month_key": "2026-12",
+      "endpoint": "/listings",
+      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=2&updatedAt=2026-12-13T05%3A06%3A20-",
+      "status_code": 200,
+      "latency_ms": 436,
+      "rows_returned": 20,
+      "counted_against_quota": 1,
+      "trigger_type": "cli"
+    },
+    {
+      "id": 178,
+      "called_at": "2026-12-15T10:38:30.520Z",
+      "month_key": "2026-12",
+      "endpoint": "/listings",
+      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-13T05%3A06%3A20-",
+      "status_code": 200,
+      "latency_ms": 2477,
+      "rows_returned": 20,
+      "counted_against_quota": 1,
+      "trigger_type": "cli"
+    },
     {
       "id": 177,
       "called_at": "2026-12-13T05:06:25.455Z",
@@ -10435,90 +10748,6 @@
       "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=2&updatedAt=2026-12-10T03%3A58%3A12-",
       "status_code": 200,
       "latency_ms": 296,
-      "rows_returned": 20,
-      "counted_against_quota": 1,
-      "trigger_type": "cli"
-    },
-    {
-      "id": 164,
-      "called_at": "2026-12-11T06:26:55.845Z",
-      "month_key": "2026-12",
-      "endpoint": "/listings",
-      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-10T03%3A58%3A12-",
-      "status_code": 200,
-      "latency_ms": 936,
-      "rows_returned": 20,
-      "counted_against_quota": 1,
-      "trigger_type": "cli"
-    },
-    {
-      "id": 163,
-      "called_at": "2026-12-10T03:58:16.762Z",
-      "month_key": "2026-12",
-      "endpoint": "/listings",
-      "query_params": "vehicle.make=Lucid&vehicle.model=Air&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=94107&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-08T02%3A49%3A46-",
-      "status_code": 200,
-      "latency_ms": 267,
-      "rows_returned": 4,
-      "counted_against_quota": 1,
-      "trigger_type": "cli"
-    },
-    {
-      "id": 162,
-      "called_at": "2026-12-10T03:58:16.465Z",
-      "month_key": "2026-12",
-      "endpoint": "/listings",
-      "query_params": "vehicle.make=Lucid&vehicle.model=Air&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-08T02%3A49%3A46-",
-      "status_code": 200,
-      "latency_ms": 268,
-      "rows_returned": 14,
-      "counted_against_quota": 1,
-      "trigger_type": "cli"
-    },
-    {
-      "id": 161,
-      "called_at": "2026-12-10T03:58:16.188Z",
-      "month_key": "2026-12",
-      "endpoint": "/listings",
-      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=94107&distance=300&sort=updatedAt.desc&limit=20&page=2&updatedAt=2026-12-08T02%3A49%3A46-",
-      "status_code": 200,
-      "latency_ms": 460,
-      "rows_returned": 8,
-      "counted_against_quota": 1,
-      "trigger_type": "cli"
-    },
-    {
-      "id": 160,
-      "called_at": "2026-12-10T03:58:15.716Z",
-      "month_key": "2026-12",
-      "endpoint": "/listings",
-      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=94107&distance=300&sort=updatedAt.desc&limit=20&page=1&updatedAt=2026-12-08T02%3A49%3A46-",
-      "status_code": 200,
-      "latency_ms": 390,
-      "rows_returned": 20,
-      "counted_against_quota": 1,
-      "trigger_type": "cli"
-    },
-    {
-      "id": 159,
-      "called_at": "2026-12-10T03:58:15.297Z",
-      "month_key": "2026-12",
-      "endpoint": "/listings",
-      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=3&updatedAt=2026-12-08T02%3A49%3A46-",
-      "status_code": 200,
-      "latency_ms": 272,
-      "rows_returned": 3,
-      "counted_against_quota": 1,
-      "trigger_type": "cli"
-    },
-    {
-      "id": 158,
-      "called_at": "2026-12-10T03:58:15.011Z",
-      "month_key": "2026-12",
-      "endpoint": "/listings",
-      "query_params": "vehicle.make=Hyundai&vehicle.model=Ioniq+5&vehicle.year=2025-2027&retailListing.price=1-50000&retailListing.used=true&zip=91311&distance=300&sort=updatedAt.desc&limit=20&page=2&updatedAt=2026-12-08T02%3A49%3A46-",
-      "status_code": 200,
-      "latency_ms": 458,
       "rows_returned": 20,
       "counted_against_quota": 1,
       "trigger_type": "cli"
