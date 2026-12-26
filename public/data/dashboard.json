@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:13:49.591Z",
+  "generatedAt": "2026-12-26T17:56:31.084Z",
   "staticSnapshot": true,
   "listings": [
     {
@@ -11553,12 +11553,12 @@
     "reserveBuffer": 50,
     "autoSyncBudgetRemaining": 843,
     "pctUsed": 10.7,
-    "dayOfMonth": 25,
+    "dayOfMonth": 26,
     "daysInMonth": 31,
-    "daysRemaining": 7,
-    "dailyBurnRate": 4.28,
-    "projectedMonthEnd": 133,
-    "safeDailyBudget": 127.6,
+    "daysRemaining": 6,
+    "dailyBurnRate": 4.12,
+    "projectedMonthEnd": 128,
+    "safeDailyBudget": 148.8,
     "dailyHistory": [
       {
         "day": "2026-12-01",
